@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6791003743">
+<title>1RM, RPE Working Weight &amp; Volume Calculator — Forge</title>
+<meta name="description" content="Free browser calculator for estimated 1-rep max (Epley), RPE-based working sets, and total training volume. No sign-up required.">
+<link rel="canonical" href="https://alexmackenzievancouver.github.io/forge-support/calculator.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Forge 1RM & RPE Strength Calculator",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web",
+      "url": "https://alexmackenzievancouver.github.io/forge-support/calculator.html",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Estimate 1-rep max, RPE working weights for 3–12 reps, and session training volume."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does RPE affect working weight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each point below RPE 10 represents roughly 1 rep in reserve (RIR). Training at RPE 8 for 5 reps uses roughly the same load as a 7-rep maximum."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg:#0d1014; --surface:#161b22; --ink:#f0f4f8;
+    --muted:#9aa6b2; --accent:#b9ff38; --cyan:#38bdf8; --line:#27303b;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--ink); background:var(--bg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.55; }
+  a { color:var(--cyan); }
+  .nav { display:flex; align-items:center; justify-content:space-between; padding:20px clamp(20px,4vw,56px); border-bottom:1px solid var(--line); }
+  .brand { font-weight:800; font-size:18px; letter-spacing:0.06em; color:var(--ink); text-decoration:none; }
+  .navlinks { display:flex; gap:18px; }
+  .navlinks a { color:var(--muted); font-weight:700; text-decoration:none; }
+  .wrap { width:min(920px,100%); margin:0 auto; padding:42px clamp(20px,4vw,56px) 64px; }
+  .eyebrow { margin:0 0 8px; font-weight:700; color:var(--accent); text-transform:uppercase; font-size:12px; letter-spacing:0.08em; }
+  h1 { margin:0; font-size:clamp(30px,5vw,48px); line-height:1.08; }
+  .lede { color:var(--muted); font-size:18px; margin:12px 0 24px; max-width:680px; }
+  .panel { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:22px; margin-bottom:20px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); }
+  .field { display:flex; flex-direction:column; gap:6px; }
+  .field label { font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); font-weight:700; }
+  .field input, .field select { background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:16px; }
+  .stat { background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .stat-label { font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+  .stat-val { font-size:28px; font-weight:800; color:var(--accent); margin-top:4px; }
+  .stat-sub { font-size:12px; color:var(--muted); margin-top:4px; }
+  table { width:100%; border-collapse:collapse; margin-top:18px; font-size:15px; }
+  th, td { padding:10px 8px; border-bottom:1px solid var(--line); text-align:left; }
+  th { font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+  .button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; border-radius:8px; text-decoration:none; font-weight:800; color:#0d1014; background:var(--accent); margin-top:12px; }
+  footer { padding:24px clamp(20px,4vw,56px); color:var(--muted); border-top:1px solid var(--line); font-size:14px; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Primary">
+  <a class="brand" href="./">FORGE</a>
+  <div class="navlinks">
+    <a href="./">Home</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </div>
+</nav>
+<main class="wrap">
+  <p class="eyebrow">Free Strength Tool · Zero Sign-Up</p>
+  <h1>1RM, RPE &amp; Volume Calculator</h1>
+  <p class="lede">Enter any recent working set to estimate your 1-rep max, auto-regulated working loads by RPE, and total session volume.</p>
+
+  <section class="panel" aria-label="Inputs">
+    <div class="grid">
+      <div class="field">
+        <label for="weight">Weight Lifted</label>
+        <input id="weight" type="number" min="1" max="1500" step="2.5" value="185">
+      </div>
+      <div class="field">
+        <label for="reps">Reps Completed (1–15)</label>
+        <input id="reps" type="number" min="1" max="15" step="1" value="6">
+      </div>
+      <div class="field">
+        <label for="sets">Working Sets</label>
+        <input id="sets" type="number" min="1" max="20" step="1" value="4">
+      </div>
+      <div class="field">
+        <label for="unit">Unit</label>
+        <select id="unit">
+          <option value="lb">lb</option>
+          <option value="kg">kg</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" aria-label="Results">
+    <div class="grid">
+      <div class="stat">
+        <div class="stat-label">Estimated 1RM (Epley)</div>
+        <div class="stat-val" id="e1rm">222 lb</div>
+        <div class="stat-sub">weight × (1 + reps / 30)</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Session Volume</div>
+        <div class="stat-val" id="volume">4,440 lb</div>
+        <div class="stat-sub" id="volumeDetail">4 sets × 6 reps × 185 lb</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Auto-Regulated 5×RPE 8</div>
+        <div class="stat-val" id="rpe8load">180 lb</div>
+        <div class="stat-sub">~2 reps in reserve</div>
+      </div>
+    </div>
+
+    <table aria-label="Suggested working loads by RPE">
+      <thead>
+        <tr><th>Target Reps</th><th>RPE 7 (Deload)</th><th>RPE 8 (Sweet Spot)</th><th>RPE 9 (Push)</th></tr>
+      </thead>
+      <tbody id="rpeBody"></tbody>
+    </table>
+
+    <div style="margin-top:22px;padding-top:16px;border-top:1px solid var(--line);">
+      <p style="margin:0;color:var(--muted);">Want your working loads adjusted automatically from Apple Health HRV, sleep, and soreness?</p>
+      <a class="button" href="https://apps.apple.com/app/id6791003743?pt=128543160&amp;ct=web_calculator&amp;mt=8">Get Forge Free on iPhone &amp; Apple Watch</a>
+    </div>
+  </section>
+</main>
+<footer>
+  Training estimates only — not medical advice. <a href="./">Forge Home</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a>
+</footer>
+<script>
+(function(){
+  const wEl = document.getElementById('weight');
+  const rEl = document.getElementById('reps');
+  const sEl = document.getElementById('sets');
+  const uEl = document.getElementById('unit');
+  function roundPlate(val, unit){ const step = unit === 'kg' ? 1.25 : 2.5; return Math.round(val / step) * step; }
+  function update(){
+    const w = Math.max(1, Number(wEl.value) || 0);
+    const r = Math.min(15, Math.max(1, Number(rEl.value) || 1));
+    const s = Math.max(1, Number(sEl.value) || 1);
+    const u = uEl.value;
+    const e1rm = r === 1 ? w : w * (1 + r / 30);
+    const vol = w * r * s;
+    const loadFor = (targetReps, rpe) => roundPlate(e1rm / (1 + (targetReps + (10 - rpe)) / 30), u);
+    document.getElementById('e1rm').textContent = Math.round(e1rm) + ' ' + u;
+    document.getElementById('volume').textContent = Math.round(vol).toLocaleString('en-US') + ' ' + u;
+    document.getElementById('volumeDetail').textContent = `${s} sets × ${r} reps × ${w} ${u}`;
+    document.getElementById('rpe8load').textContent = loadFor(5, 8) + ' ' + u;
+    document.getElementById('rpeBody').innerHTML = [3,5,8,10,12].map(tr =>
+      `<tr><td>${tr} reps</td><td>${loadFor(tr,7)} ${u}</td><td><strong>${loadFor(tr,8)} ${u}</strong></td><td>${loadFor(tr,9)} ${u}</td></tr>`
+    ).join('');
+  }
+  [wEl, rEl, sEl, uEl].forEach(el => el.addEventListener('input', update));
+  update();
+})();
+</script>
+</body>
+</html>
