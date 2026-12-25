@@ -1,0 +1,5214 @@
+[
+  {
+    "alternatives" : [
+      "Front Squat",
+      "Goblet Squat",
+      "Kettlebell Goblet Squat",
+      "Bodyweight Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-backSquat-barbellBack",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Bend hips and knees together until your thighs are near level, then stand by pushing the whole foot into the floor.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Bend hips and knees together until your thighs are near level, then stand by pushing the whole foot into the floor.",
+    "name" : "Barbell Back Squat",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Glutes",
+      "Core"
+    ],
+    "setup" : "Rest the bar across your upper back, not your neck. Feet about shoulder width, toes slightly out.",
+    "summary" : "Works your quads, with help from glutes and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Back Squat",
+      "Goblet Squat",
+      "Kettlebell Goblet Squat",
+      "Bodyweight Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-frontSquat-barbell",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Sit straight down with your chest tall. Keep the elbows up as you stand.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Sit straight down with your chest tall. Keep the elbows up as you stand.",
+    "name" : "Front Squat",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Glutes",
+      "Core"
+    ],
+    "setup" : "Hold the bar on the front of your shoulders with your elbows high.",
+    "summary" : "Works your quads, with help from glutes and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Kettlebell Goblet Squat",
+      "Barbell Back Squat",
+      "Front Squat",
+      "Bodyweight Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-gobletSquat-dumbbellNear",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Sit down between your knees, keep the weight close, then stand tall.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Sit down between your knees, keep the weight close, then stand tall.",
+    "name" : "Goblet Squat",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Glutes",
+      "Core"
+    ],
+    "setup" : "Hold one dumbbell upright against your chest, elbows pointing down.",
+    "summary" : "Works your quads, with help from glutes and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Goblet Squat",
+      "Barbell Back Squat",
+      "Front Squat",
+      "Bodyweight Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-gobletSquat-kettlebellHeld",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Kettlebell",
+    "execution" : "Sit down between your knees, keep the weight close, then stand tall.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Sit down between your knees, keep the weight close, then stand tall.",
+    "name" : "Kettlebell Goblet Squat",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Glutes",
+      "Core"
+    ],
+    "setup" : "Hold the kettlebell by the sides of its handle, close to your chest.",
+    "summary" : "Works your quads, with help from glutes and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Back Squat",
+      "Box Squat",
+      "Chair Squat",
+      "Dumbbell Thruster"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-airSquat-none",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lower until your thighs are near level or as far as you control, then stand.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Lower until your thighs are near level or as far as you control, then stand.",
+    "name" : "Bodyweight Squat",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Stand with feet about shoulder width. Let your arms reach forward for balance as you lower.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Sit-to-Stand",
+      "Barbell Back Squat",
+      "Bodyweight Squat",
+      "Box Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-boxSquat-none",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Reach your hips back, touch the seat lightly, then stand without rocking.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Reach your hips back, touch the seat lightly, then stand without rocking.",
+    "name" : "Chair Squat",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Stand just in front of a sturdy chair that won't slide.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Chair Squat",
+      "Barbell Back Squat",
+      "Bodyweight Squat",
+      "Box Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-boxSquat-none",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lean forward and stand up. Sit back down slowly rather than dropping.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Lean forward and stand up. Sit back down slowly rather than dropping.",
+    "name" : "Sit-to-Stand",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Sit near the front of a sturdy chair with your feet under your knees.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Back Squat",
+      "Bodyweight Squat",
+      "Chair Squat",
+      "Dumbbell Thruster"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-barbellBoxSquat-barbellBack",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Sit back to the box under control, stay tight, then drive up without rocking.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Sit back to the box under control, stay tight, then drive up without rocking.",
+    "name" : "Box Squat",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "setup" : "Set a box or bench behind you at about knee height, bar across your upper back.",
+    "summary" : "Works your quads, with help from glutes and hamstrings.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Back Squat",
+      "Bodyweight Squat",
+      "Box Squat",
+      "Chair Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-legPress-none",
+    "cues" : [
+      "Hips stay on the pad.",
+      "Whole foot stays on the platform.",
+      "Knees follow your toes."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Machine",
+    "execution" : "Lower until your knees are well bent and your hips stay down, then press without snapping the knees straight.",
+    "hold" : false,
+    "mistake" : "Going so deep that your lower back rolls off the pad.",
+    "movement" : "Lower until your knees are well bent and your hips stay down, then press without snapping the knees straight.",
+    "name" : "Leg Press",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Hips stay on the pad.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Sit with your hips and back flat on the pad, feet about shoulder width on the platform.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Farmer Carry",
+      "Plank",
+      "Side Plank",
+      "Towel Row Isometric"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-wallSit-none",
+    "cues" : [
+      "Breathe through the hold.",
+      "Keep joints stacked.",
+      "End the set before position breaks."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Bodyweight",
+    "execution" : "Hold with your back flat against the wall. Breathe steadily. Count seconds, not reps.",
+    "hold" : true,
+    "mistake" : "Holding past the point where alignment and breathing are still controlled.",
+    "movement" : "Hold with your back flat against the wall. Breathe steadily. Count seconds, not reps.",
+    "name" : "Wall Sit",
+    "phases" : [
+      [
+        "Set",
+        "Stack joints and find a stable position."
+      ],
+      [
+        "Hold",
+        "Keep pressure even and breathe."
+      ],
+      [
+        "Stop",
+        "End before pain or shaking changes position."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Breathe through the hold.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Slide down a wall until your knees are bent about 90 degrees, feet under your knees.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Hold steady for the prescribed time; breathe instead of bracing harder every second."
+  },
+  {
+    "alternatives" : [
+      "Barbell Back Squat",
+      "Bodyweight Squat",
+      "Box Squat",
+      "Chair Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-thruster-dumbbells",
+    "cues" : [
+      "Full foot stays planted.",
+      "Knees follow the middle toes.",
+      "Stop before depth changes your posture or causes pain."
+    ],
+    "duration" : 4.299999999999999,
+    "equipment" : "Dumbbell",
+    "execution" : "Squat, stand up hard, and use that drive to press the dumbbells overhead.",
+    "hold" : false,
+    "mistake" : "Chasing depth by lifting the heels or letting the knees collapse inward.",
+    "movement" : "Squat, stand up hard, and use that drive to press the dumbbells overhead.",
+    "name" : "Dumbbell Thruster",
+    "phases" : [
+      [
+        "Set",
+        "Feet planted, ribs stacked, eyes forward."
+      ],
+      [
+        "Lower",
+        "Hips and knees bend together under control."
+      ],
+      [
+        "Drive",
+        "Push the floor away and finish tall."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Full foot stays planted.",
+    "secondary" : [
+      "Shoulders",
+      "Glutes",
+      "Triceps"
+    ],
+    "setup" : "Hold the dumbbells at your shoulders, feet about shoulder width.",
+    "summary" : "Works your quads, with help from shoulders, glutes and triceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Romanian Deadlift",
+      "Good Morning",
+      "Kettlebell Romanian Deadlift",
+      "Romanian Deadlift"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-deadlift-barbell",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Push the floor away with the bar close to your legs, then bring your hips through and stand tall.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push the floor away with the bar close to your legs, then bring your hips through and stand tall.",
+    "name" : "Barbell Deadlift",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Glutes",
+      "Lower back",
+      "Upper back"
+    ],
+    "setup" : "Stand with the bar over the middle of your feet. Hinge down, grip outside your legs, and flatten your back.",
+    "summary" : "Works your hamstrings, with help from glutes, lower back and upper back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Deadlift",
+      "Kettlebell Deadlift",
+      "Kettlebell Swing",
+      "Barbell Deadlift"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-trapBarDeadlift-trapBar",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Push the floor away, stand tall, then return the weight under control.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push the floor away, stand tall, then return the weight under control.",
+    "name" : "Trap Bar Deadlift",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Quads",
+      "Hamstrings",
+      "Upper back"
+    ],
+    "setup" : "Stand in the centre of the frame and grip the handles beside you.",
+    "summary" : "Works your glutes, with help from quads, hamstrings and upper back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Trap Bar Deadlift",
+      "Kettlebell Deadlift",
+      "Kettlebell Swing",
+      "Barbell Deadlift"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-trapBarDeadlift-dumbbells",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Push the floor away and stand tall with the weights by your sides.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push the floor away and stand tall with the weights by your sides.",
+    "name" : "Dumbbell Deadlift",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Hamstrings",
+      "Quads",
+      "Upper back"
+    ],
+    "setup" : "Stand with a dumbbell on the floor beside each foot. Hinge and bend your knees to grip them.",
+    "summary" : "Works your glutes, with help from hamstrings, quads and upper back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Deadlift",
+      "Trap Bar Deadlift",
+      "Kettlebell Swing",
+      "Barbell Deadlift"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-trapBarDeadlift-kettlebell",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Kettlebell",
+    "execution" : "Push the floor away and stand tall. Lower it back to the same spot.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push the floor away and stand tall. Lower it back to the same spot.",
+    "name" : "Kettlebell Deadlift",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Hamstrings",
+      "Quads"
+    ],
+    "setup" : "Stand over the kettlebell with it between your ankles. Hinge down with a flat back.",
+    "summary" : "Works your glutes, with help from hamstrings and quads.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Romanian Deadlift",
+      "Kettlebell Romanian Deadlift",
+      "Barbell Deadlift",
+      "Good Morning"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-romanianDeadlift-barbell",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Barbell",
+    "execution" : "Push your hips back and slide the bar down your legs until your hamstrings are tight, then stand.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push your hips back and slide the bar down your legs until your hamstrings are tight, then stand.",
+    "name" : "Romanian Deadlift",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Glutes",
+      "Lower back"
+    ],
+    "setup" : "Stand tall holding the bar against your thighs, knees soft.",
+    "summary" : "Works your hamstrings, with help from glutes and lower back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Kettlebell Romanian Deadlift",
+      "Romanian Deadlift",
+      "Barbell Deadlift",
+      "Good Morning"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-romanianDeadlift-dumbbells",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Dumbbell",
+    "execution" : "Push your hips back with the weights close to your legs, stop when your hamstrings are tight, then stand.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push your hips back with the weights close to your legs, stop when your hamstrings are tight, then stand.",
+    "name" : "Dumbbell Romanian Deadlift",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Glutes",
+      "Lower back"
+    ],
+    "setup" : "Stand tall with the dumbbells in front of your thighs, knees soft.",
+    "summary" : "Works your hamstrings, with help from glutes and lower back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Romanian Deadlift",
+      "Romanian Deadlift",
+      "Barbell Deadlift",
+      "Good Morning"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-romanianDeadlift-kettlebell",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Kettlebell",
+    "execution" : "Push your hips back until your hamstrings are tight, then stand tall.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push your hips back until your hamstrings are tight, then stand tall.",
+    "name" : "Kettlebell Romanian Deadlift",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Glutes",
+      "Lower back"
+    ],
+    "setup" : "Hold the kettlebell in both hands in front of your thighs, knees soft.",
+    "summary" : "Works your hamstrings, with help from glutes and lower back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Single-Leg Hip Hinge",
+      "Barbell Deadlift",
+      "Dumbbell Romanian Deadlift",
+      "Good Morning"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-singleLegDeadlift-dumbbells",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.8000000000000003,
+    "equipment" : "Dumbbell",
+    "execution" : "Tip forward as the free leg reaches back, keeping your hips level, then return to standing.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Tip forward as the free leg reaches back, keeping your hips level, then return to standing.",
+    "name" : "Single-Leg Romanian Deadlift",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Glutes",
+      "Core"
+    ],
+    "setup" : "Stand on one leg with that knee soft, a dumbbell in each hand.",
+    "summary" : "Works your hamstrings, with help from glutes and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Single-Leg Romanian Deadlift",
+      "Barbell Deadlift",
+      "Dumbbell Romanian Deadlift",
+      "Good Morning"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-singleLegDeadlift-none",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.8000000000000003,
+    "equipment" : "Bodyweight",
+    "execution" : "Tip forward as the free leg reaches back, keeping your hips level, then return to standing.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Tip forward as the free leg reaches back, keeping your hips level, then return to standing.",
+    "name" : "Single-Leg Hip Hinge",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Glutes",
+      "Core"
+    ],
+    "setup" : "Stand on one leg with that knee soft. Hold a wall lightly if balance is the limit.",
+    "summary" : "Works your hamstrings, with help from glutes and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Deadlift",
+      "Dumbbell Romanian Deadlift",
+      "Good Morning",
+      "Kettlebell Romanian Deadlift"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-hipHinge-none",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Bodyweight",
+    "execution" : "Push your hips straight back with a long spine until your hamstrings are tight, then stand.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push your hips straight back with a long spine until your hamstrings are tight, then stand.",
+    "name" : "Hip Hinge Drill",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Stand tall with your hands on your hips and knees soft.",
+    "summary" : "Works your hamstrings, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Deadlift",
+      "Dumbbell Romanian Deadlift",
+      "Kettlebell Romanian Deadlift",
+      "Romanian Deadlift"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-goodMorning-barbellBack",
+    "cues" : [
+      "Hips move back, not just down.",
+      "Load stays close.",
+      "Spine stays long and braced."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Barbell",
+    "execution" : "Push your hips back until your trunk is well forward and your back is still flat, then stand.",
+    "hold" : false,
+    "mistake" : "Turning the hinge into a squat or reaching the load away from the body.",
+    "movement" : "Push your hips back until your trunk is well forward and your back is still flat, then stand.",
+    "name" : "Good Morning",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips move back, not just down.",
+    "secondary" : [
+      "Lower back",
+      "Glutes"
+    ],
+    "setup" : "Rest a light bar across your upper back, feet hip width, knees soft.",
+    "summary" : "Works your hamstrings, with help from lower back and glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Deadlift",
+      "Kettlebell Deadlift",
+      "Trap Bar Deadlift",
+      "Barbell Deadlift"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-kettlebellSwing-kettlebell",
+    "cues" : [
+      "Your hips do the work, not your arms.",
+      "Flat back in the hinge.",
+      "Stand tall at the top without leaning back."
+    ],
+    "duration" : 1.6800000000000002,
+    "equipment" : "Kettlebell",
+    "execution" : "Snap your hips forward so the bell floats to chest height, then let it swing back into the hinge.",
+    "hold" : false,
+    "mistake" : "Squatting the bell down or lifting it with your shoulders.",
+    "movement" : "Snap your hips forward so the bell floats to chest height, then let it swing back into the hinge.",
+    "name" : "Kettlebell Swing",
+    "phases" : [
+      [
+        "Set",
+        "Brace and keep the load close."
+      ],
+      [
+        "Reach",
+        "Send hips back until hamstrings load."
+      ],
+      [
+        "Stand",
+        "Drive hips forward without leaning back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Your hips do the work, not your arms.",
+    "secondary" : [
+      "Hamstrings",
+      "Lower back",
+      "Core"
+    ],
+    "setup" : "Hinge and hike the kettlebell back between your thighs.",
+    "summary" : "Works your glutes, with help from hamstrings, lower back and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Prone Back Extension",
+      "Barbell Deadlift",
+      "Dumbbell Romanian Deadlift",
+      "Good Morning"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-backExtension-none",
+    "cues" : [
+      "Keep neck long.",
+      "Lift only as far as you control.",
+      "Move without momentum."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Machine",
+    "execution" : "Lower your trunk under control, then rise until your body is one straight line. Don't lean back past it.",
+    "hold" : false,
+    "mistake" : "Throwing the head and chest up to chase range.",
+    "movement" : "Lower your trunk under control, then rise until your body is one straight line. Don't lean back past it.",
+    "name" : "Back Extension",
+    "phases" : [
+      [
+        "Set",
+        "Neck long and hips supported."
+      ],
+      [
+        "Lift",
+        "Move through hips and upper back."
+      ],
+      [
+        "Lower",
+        "Lower without dropping position."
+      ]
+    ],
+    "primary" : "Lower back",
+    "primaryCue" : "Keep neck long.",
+    "secondary" : [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "setup" : "Set the pad just below your hip crease and hook your feet in.",
+    "summary" : "Works your lower back, with help from glutes and hamstrings.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Back Extension",
+      "Barbell Deadlift",
+      "Bird Dog",
+      "Dumbbell Romanian Deadlift"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-proneExtension-none",
+    "cues" : [
+      "Keep neck long.",
+      "Lift only as far as you control.",
+      "Move without momentum."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lift your chest a few centimetres with a long neck, pause, then lower.",
+    "hold" : false,
+    "mistake" : "Throwing the head and chest up to chase range.",
+    "movement" : "Lift your chest a few centimetres with a long neck, pause, then lower.",
+    "name" : "Prone Back Extension",
+    "phases" : [
+      [
+        "Set",
+        "Neck long and hips supported."
+      ],
+      [
+        "Lift",
+        "Move through hips and upper back."
+      ],
+      [
+        "Lower",
+        "Lower without dropping position."
+      ]
+    ],
+    "primary" : "Lower back",
+    "primaryCue" : "Keep neck long.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Lie face down with your arms by your sides and forehead near the floor.",
+    "summary" : "Works your lower back, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Split Squat",
+      "Dumbbell Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-splitSquat-none",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Drop straight down until the back knee is just above the floor, then push up through the front foot.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Drop straight down until the back knee is just above the floor, then push up through the front foot.",
+    "name" : "Split Squat",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Take a long stance, front foot flat, back heel raised.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Split Squat",
+      "Dumbbell Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-splitSquat-dumbbells",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Drop straight down until the back knee is just above the floor, then push up through the front foot.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Drop straight down until the back knee is just above the floor, then push up through the front foot.",
+    "name" : "Dumbbell Split Squat",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Take a long stance with a dumbbell in each hand, back heel raised.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Split Squat",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-supportedSplitSquat-none",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lower only as far as you control, then push up through the front foot.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Lower only as far as you control, then push up through the front foot.",
+    "name" : "Supported Split Squat",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Take a long stance and hold a counter or rail with one hand for balance.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Split Squat",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-rearFootElevated-dumbbells",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Lower straight down over the front foot, then stand by pushing through it.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Lower straight down over the front foot, then stand by pushing through it.",
+    "name" : "Rear-Foot Elevated Split Squat",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Rest the top of your back foot on a bench and set the front foot well forward.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Forward Lunge",
+      "Dumbbell Split Squat",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-reverseLunge-none",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.4000000000000004,
+    "equipment" : "Bodyweight",
+    "execution" : "Step back, lower until the back knee is just above the floor, then push through the front foot to return.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Step back, lower until the back knee is just above the floor, then push through the front foot to return.",
+    "name" : "Reverse Lunge",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Stand tall with feet under your hips.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Reverse Lunge",
+      "Dumbbell Forward Lunge",
+      "Dumbbell Split Squat",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-reverseLunge-dumbbells",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.4000000000000004,
+    "equipment" : "Dumbbell",
+    "execution" : "Step back, lower until the back knee is just above the floor, then push through the front foot to return.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Step back, lower until the back knee is just above the floor, then push through the front foot to return.",
+    "name" : "Dumbbell Reverse Lunge",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Stand tall with a dumbbell in each hand.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Split Squat",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-forwardLunge-none",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.4000000000000004,
+    "equipment" : "Bodyweight",
+    "execution" : "Step forward, lower with the front foot flat, then push back to where you started.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Step forward, lower with the front foot flat, then push back to where you started.",
+    "name" : "Forward Lunge",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Stand tall with feet under your hips.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Split Squat",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-forwardLunge-dumbbells",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.4000000000000004,
+    "equipment" : "Dumbbell",
+    "execution" : "Step forward, lower with the front foot flat, then push back to where you started.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Step forward, lower with the front foot flat, then push back to where you started.",
+    "name" : "Dumbbell Forward Lunge",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Stand tall with a dumbbell in each hand.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Step-Up",
+      "Dumbbell Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Split Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-stepUp-none",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.5500000000000003,
+    "equipment" : "Bodyweight",
+    "execution" : "Lean slightly forward and stand up on that leg. Lower slowly without pushing off the floor foot.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Lean slightly forward and stand up on that leg. Lower slowly without pushing off the floor foot.",
+    "name" : "Low Step-Up",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Place one whole foot on a low, solid step.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Low Step-Up",
+      "Dumbbell Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Split Squat"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-stepUp-dumbbells",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.5500000000000003,
+    "equipment" : "Dumbbell",
+    "execution" : "Stand up on that leg without bouncing off the floor foot, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Stand up on that leg without bouncing off the floor foot, then lower slowly.",
+    "name" : "Dumbbell Step-Up",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Hold a dumbbell in each hand and place one whole foot on a solid box.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Forward Lunge",
+      "Dumbbell Reverse Lunge",
+      "Dumbbell Split Squat",
+      "Dumbbell Step-Up"
+    ],
+    "breathing" : "Breathe in before lowering, brace through the hardest part, then reset at the top.",
+    "clip" : "demo-lateralLunge-none",
+    "cues" : [
+      "Front foot stays heavy.",
+      "Torso stays quiet.",
+      "Use a shorter range if balance or knee comfort changes."
+    ],
+    "duration" : 3.4000000000000004,
+    "equipment" : "Bodyweight",
+    "execution" : "Step wide to one side, sit into that hip with the other leg straight, then push back.",
+    "hold" : false,
+    "mistake" : "Pushing off the back leg so hard that the front leg stops doing the work.",
+    "movement" : "Step wide to one side, sit into that hip with the other leg straight, then push back.",
+    "name" : "Lateral Lunge",
+    "phases" : [
+      [
+        "Set",
+        "Front foot heavy and stance stable."
+      ],
+      [
+        "Drop",
+        "Lower straight down without chasing distance."
+      ],
+      [
+        "Drive",
+        "Stand through the front leg."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Front foot stays heavy.",
+    "secondary" : [
+      "Glutes"
+    ],
+    "setup" : "Stand with your feet together and hands in front for balance.",
+    "summary" : "Works your quads, with help from glutes.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Bench Press",
+      "Incline Bench Press",
+      "Incline Dumbbell Press",
+      "Incline Push-Up"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-benchPress-barbell",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Lower to mid-chest with your forearms upright, then press up and slightly back over your shoulders.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower to mid-chest with your forearms upright, then press up and slightly back over your shoulders.",
+    "name" : "Bench Press",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Triceps",
+      "Shoulders"
+    ],
+    "setup" : "Lie with your eyes under the bar, feet flat, shoulder blades pulled back. Use a spotter or safety arms for hard sets.",
+    "summary" : "Works your chest, with help from triceps and shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bench Press",
+      "Incline Bench Press",
+      "Incline Dumbbell Press",
+      "Incline Push-Up"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-benchPress-dumbbells",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Lower beside your chest with your forearms upright, then press up.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower beside your chest with your forearms upright, then press up.",
+    "name" : "Dumbbell Bench Press",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Triceps",
+      "Shoulders"
+    ],
+    "setup" : "Lie with a dumbbell over each shoulder, feet flat, shoulder blades pulled back.",
+    "summary" : "Works your chest, with help from triceps and shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bench Dip",
+      "Dip",
+      "Close-Grip Push-Up",
+      "Bench Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-closeGripBench-barbell",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Lower to the bottom of your chest with your elbows close to your sides, then press.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower to the bottom of your chest with your elbows close to your sides, then press.",
+    "name" : "Close-Grip Bench Press",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Triceps",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Chest",
+      "Shoulders"
+    ],
+    "setup" : "Grip the bar at about shoulder width, wrists straight.",
+    "summary" : "Works your triceps, with help from chest and shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Incline Bench Press",
+      "Bench Press",
+      "Dumbbell Bench Press",
+      "Incline Push-Up"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-inclinePress-dumbbells",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Lower beside your upper chest with your forearms upright, then press up.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower beside your upper chest with your forearms upright, then press up.",
+    "name" : "Incline Dumbbell Press",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Shoulders",
+      "Triceps"
+    ],
+    "setup" : "Set the bench to about 30 degrees and hold the dumbbells over your upper chest.",
+    "summary" : "Works your chest, with help from shoulders and triceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Incline Dumbbell Press",
+      "Bench Press",
+      "Dumbbell Bench Press",
+      "Incline Push-Up"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-inclinePress-barbell",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Lower to your upper chest, then press up over your shoulders.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower to your upper chest, then press up over your shoulders.",
+    "name" : "Incline Bench Press",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Shoulders",
+      "Triceps"
+    ],
+    "setup" : "Set the bench to about 30 degrees and grip the bar just outside your shoulders.",
+    "summary" : "Works your chest, with help from shoulders and triceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bench Press",
+      "Dumbbell Bench Press",
+      "Incline Bench Press",
+      "Incline Dumbbell Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-floorPress-dumbbells",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Lower until your upper arms touch the floor lightly, pause, then press.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower until your upper arms touch the floor lightly, pause, then press.",
+    "name" : "Dumbbell Floor Press",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Triceps"
+    ],
+    "setup" : "Lie on the floor with knees bent and the dumbbells over your shoulders.",
+    "summary" : "Works your chest, with help from triceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bench Press",
+      "Dumbbell Bench Press",
+      "Incline Bench Press",
+      "Incline Dumbbell Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-machineChestPress-none",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Machine",
+    "execution" : "Press forward without shrugging, then return until you feel a mild chest stretch.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Press forward without shrugging, then return until you feel a mild chest stretch.",
+    "name" : "Machine Chest Press",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Triceps",
+      "Shoulders"
+    ],
+    "setup" : "Set the seat so the handles line up with mid-chest.",
+    "summary" : "Works your chest, with help from triceps and shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Tempo Push-Up",
+      "Bench Press",
+      "Dumbbell Bench Press",
+      "Incline Bench Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-pushUp-none",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lower until your chest is close to the floor, then press the whole body up together.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower until your chest is close to the floor, then press the whole body up together.",
+    "name" : "Push-Up",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "setup" : "Hands just wider than your shoulders, body in one straight line.",
+    "summary" : "Works your chest, with help from triceps, shoulders and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Push-Up",
+      "Bench Press",
+      "Dumbbell Bench Press",
+      "Incline Bench Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-pushUp-none",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Take about three seconds to lower, pause just above the floor, then press up.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Take about three seconds to lower, pause just above the floor, then press up.",
+    "name" : "Tempo Push-Up",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "setup" : "Hands just wider than your shoulders, body in one straight line.",
+    "summary" : "Works your chest, with help from triceps, shoulders and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bench Press",
+      "Dumbbell Bench Press",
+      "Incline Bench Press",
+      "Incline Dumbbell Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-inclinePushUp-none",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lower your chest toward the edge, then press away. A higher surface makes it easier.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower your chest toward the edge, then press away. A higher surface makes it easier.",
+    "name" : "Incline Push-Up",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Triceps",
+      "Shoulders"
+    ],
+    "setup" : "Put your hands on a bench or counter that won't move, body in one straight line.",
+    "summary" : "Works your chest, with help from triceps and shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bench Press",
+      "Dumbbell Bench Press",
+      "Incline Bench Press",
+      "Incline Dumbbell Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-wallPushUp-none",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Bend your elbows to bring your chest toward the wall, then press away with your body straight.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Bend your elbows to bring your chest toward the wall, then press away with your body straight.",
+    "name" : "Wall Push-Up",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Triceps",
+      "Shoulders"
+    ],
+    "setup" : "Stand a step from a wall with your hands on it at chest height.",
+    "summary" : "Works your chest, with help from triceps and shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bench Dip",
+      "Close-Grip Bench Press",
+      "Dip",
+      "Push-Up"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-closePushUp-none",
+    "cues" : [
+      "Wrists stay stacked.",
+      "Shoulders stay away from ears.",
+      "Leave one or two clean reps before form breaks."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lower with your elbows brushing your ribs, then press up.",
+    "hold" : false,
+    "mistake" : "Flaring elbows or losing trunk position to force extra reps.",
+    "movement" : "Lower with your elbows brushing your ribs, then press up.",
+    "name" : "Close-Grip Push-Up",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Triceps",
+    "primaryCue" : "Wrists stay stacked.",
+    "secondary" : [
+      "Chest",
+      "Core"
+    ],
+    "setup" : "Place your hands under your shoulders, body in one straight line.",
+    "summary" : "Works your triceps, with help from chest and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Cable Fly",
+      "Dumbbell Pullover",
+      "Bench Press",
+      "Dumbbell Bench Press"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-dumbbellFly-dumbbells",
+    "cues" : [
+      "Keep the same slight elbow bend.",
+      "Stop the stretch at chest level.",
+      "Move your upper arms, not your hands."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Open your arms wide until level with your chest, then bring them together with the same elbow bend.",
+    "hold" : false,
+    "mistake" : "Going too heavy, so the elbows bend and it becomes a press.",
+    "movement" : "Open your arms wide until level with your chest, then bring them together with the same elbow bend.",
+    "name" : "Dumbbell Fly",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Keep the same slight elbow bend.",
+    "secondary" : [
+      "Shoulders"
+    ],
+    "setup" : "Lie on a bench with light dumbbells over your chest and elbows slightly bent.",
+    "summary" : "Works your chest, with help from shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Fly",
+      "Dumbbell Pullover",
+      "Bench Press",
+      "Dumbbell Bench Press"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-cableFly-none",
+    "cues" : [
+      "Keep the same slight elbow bend.",
+      "Stop the stretch at chest level.",
+      "Move your upper arms, not your hands."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Bring your hands together in front of your chest, pause, then open slowly.",
+    "hold" : false,
+    "mistake" : "Going too heavy, so the elbows bend and it becomes a press.",
+    "movement" : "Bring your hands together in front of your chest, pause, then open slowly.",
+    "name" : "Cable Fly",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Chest",
+    "primaryCue" : "Keep the same slight elbow bend.",
+    "secondary" : [
+      "Shoulders"
+    ],
+    "setup" : "Stand between two cables set at shoulder height, elbows slightly bent.",
+    "summary" : "Works your chest, with help from shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Bench Dip",
+      "Close-Grip Bench Press",
+      "Close-Grip Push-Up",
+      "Bench Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-dip-none",
+    "cues" : [
+      "Shoulders stay down.",
+      "Only go as deep as is comfortable.",
+      "Elbows point back."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lean slightly forward and lower until your upper arms are about level, then press up.",
+    "hold" : false,
+    "mistake" : "Dropping too deep and letting the shoulders roll forward.",
+    "movement" : "Lean slightly forward and lower until your upper arms are about level, then press up.",
+    "name" : "Dip",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Triceps",
+    "primaryCue" : "Shoulders stay down.",
+    "secondary" : [
+      "Chest",
+      "Shoulders"
+    ],
+    "setup" : "Support yourself on parallel bars with straight arms, shoulders down.",
+    "summary" : "Works your triceps, with help from chest and shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Close-Grip Bench Press",
+      "Dip",
+      "Close-Grip Push-Up",
+      "Bench Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-benchDip-none",
+    "cues" : [
+      "Shoulders stay down.",
+      "Only go as deep as is comfortable.",
+      "Elbows point back."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lower a short, comfortable range with your back close to the bench, then press up.",
+    "hold" : false,
+    "mistake" : "Dropping too deep and letting the shoulders roll forward.",
+    "movement" : "Lower a short, comfortable range with your back close to the bench, then press up.",
+    "name" : "Bench Dip",
+    "phases" : [
+      [
+        "Set",
+        "Wrists stacked and shoulders quiet."
+      ],
+      [
+        "Lower",
+        "Control the descent without flaring elbows."
+      ],
+      [
+        "Press",
+        "Press away and stop before form breaks."
+      ]
+    ],
+    "primary" : "Triceps",
+    "primaryCue" : "Shoulders stay down.",
+    "secondary" : [
+      "Chest",
+      "Shoulders"
+    ],
+    "setup" : "Hands on a sturdy bench behind you, legs out in front.",
+    "summary" : "Works your triceps, with help from chest and shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Shoulder Press",
+      "Pike Push-Up",
+      "Machine Shoulder Press",
+      "Seated Dumbbell Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-shoulderPress-barbell",
+    "cues" : [
+      "Ribs stay stacked over pelvis.",
+      "Press up, not backward.",
+      "Lower with control."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Press straight up, moving your head back out of the way, and finish with the bar over your shoulders.",
+    "hold" : false,
+    "mistake" : "Arching the low back to make the weight move.",
+    "movement" : "Press straight up, moving your head back out of the way, and finish with the bar over your shoulders.",
+    "name" : "Overhead Press",
+    "phases" : [
+      [
+        "Set",
+        "Ribs down and wrists over elbows."
+      ],
+      [
+        "Press",
+        "Move the weight up, not backward."
+      ],
+      [
+        "Lower",
+        "Return on the same path."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Ribs stay stacked over pelvis.",
+    "secondary" : [
+      "Triceps",
+      "Core"
+    ],
+    "setup" : "Hold the bar at your collarbones, wrists over elbows, ribs down.",
+    "summary" : "Works your shoulders, with help from triceps and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Overhead Press",
+      "Machine Shoulder Press",
+      "Pike Push-Up",
+      "Seated Dumbbell Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-shoulderPress-dumbbells",
+    "cues" : [
+      "Ribs stay stacked over pelvis.",
+      "Press up, not backward.",
+      "Lower with control."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Press up until your arms are straight over your shoulders, then lower on the same path.",
+    "hold" : false,
+    "mistake" : "Arching the low back to make the weight move.",
+    "movement" : "Press up until your arms are straight over your shoulders, then lower on the same path.",
+    "name" : "Dumbbell Shoulder Press",
+    "phases" : [
+      [
+        "Set",
+        "Ribs down and wrists over elbows."
+      ],
+      [
+        "Press",
+        "Move the weight up, not backward."
+      ],
+      [
+        "Lower",
+        "Return on the same path."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Ribs stay stacked over pelvis.",
+    "secondary" : [
+      "Triceps"
+    ],
+    "setup" : "Hold the dumbbells at shoulder height, wrists over elbows.",
+    "summary" : "Works your shoulders, with help from triceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Machine Shoulder Press",
+      "Dumbbell Shoulder Press",
+      "Overhead Press",
+      "Pike Push-Up"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-seatedShoulderPress-dumbbells",
+    "cues" : [
+      "Ribs stay stacked over pelvis.",
+      "Press up, not backward.",
+      "Lower with control."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Press up without arching away from the pad, then lower on the same path.",
+    "hold" : false,
+    "mistake" : "Arching the low back to make the weight move.",
+    "movement" : "Press up without arching away from the pad, then lower on the same path.",
+    "name" : "Seated Dumbbell Press",
+    "phases" : [
+      [
+        "Set",
+        "Ribs down and wrists over elbows."
+      ],
+      [
+        "Press",
+        "Move the weight up, not backward."
+      ],
+      [
+        "Lower",
+        "Return on the same path."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Ribs stay stacked over pelvis.",
+    "secondary" : [
+      "Triceps"
+    ],
+    "setup" : "Sit against an upright bench with the dumbbells at shoulder height.",
+    "summary" : "Works your shoulders, with help from triceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Seated Dumbbell Press",
+      "Dumbbell Shoulder Press",
+      "Overhead Press",
+      "Pike Push-Up"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-seatedShoulderPress-bar",
+    "cues" : [
+      "Ribs stay stacked over pelvis.",
+      "Press up, not backward.",
+      "Lower with control."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Machine",
+    "execution" : "Press up without shrugging, then lower under control.",
+    "hold" : false,
+    "mistake" : "Arching the low back to make the weight move.",
+    "movement" : "Press up without shrugging, then lower under control.",
+    "name" : "Machine Shoulder Press",
+    "phases" : [
+      [
+        "Set",
+        "Ribs down and wrists over elbows."
+      ],
+      [
+        "Press",
+        "Move the weight up, not backward."
+      ],
+      [
+        "Lower",
+        "Return on the same path."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Ribs stay stacked over pelvis.",
+    "secondary" : [
+      "Triceps"
+    ],
+    "setup" : "Set the seat so the handles start at about shoulder height.",
+    "summary" : "Works your shoulders, with help from triceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Overhead Press",
+      "Dumbbell Shoulder Press",
+      "Machine Shoulder Press",
+      "Seated Dumbbell Press"
+    ],
+    "breathing" : "Breathe in before the rep, brace, then exhale after the hardest press.",
+    "clip" : "demo-pikePushUp-none",
+    "cues" : [
+      "Ribs stay stacked over pelvis.",
+      "Press up, not backward.",
+      "Lower with control."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lower the top of your head toward the floor in front of your hands, then press back.",
+    "hold" : false,
+    "mistake" : "Arching the low back to make the weight move.",
+    "movement" : "Lower the top of your head toward the floor in front of your hands, then press back.",
+    "name" : "Pike Push-Up",
+    "phases" : [
+      [
+        "Set",
+        "Ribs down and wrists over elbows."
+      ],
+      [
+        "Press",
+        "Move the weight up, not backward."
+      ],
+      [
+        "Lower",
+        "Return on the same path."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Ribs stay stacked over pelvis.",
+    "secondary" : [
+      "Triceps",
+      "Core"
+    ],
+    "setup" : "From a push-up position, walk your feet in and lift your hips high.",
+    "summary" : "Works your shoulders, with help from triceps and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Plank",
+      "Side Plank",
+      "Farmer Carry",
+      "Overhead Press"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-wallHandstand-none",
+    "cues" : [
+      "Breathe through the hold.",
+      "Keep joints stacked.",
+      "End the set before position breaks."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Bodyweight",
+    "execution" : "Push the floor away and hold one straight line. Come down before your arms bend. Count seconds, not reps.",
+    "hold" : true,
+    "mistake" : "Holding past the point where alignment and breathing are still controlled.",
+    "movement" : "Push the floor away and hold one straight line. Come down before your arms bend. Count seconds, not reps.",
+    "name" : "Wall Handstand Hold",
+    "phases" : [
+      [
+        "Set",
+        "Stack joints and find a stable position."
+      ],
+      [
+        "Hold",
+        "Keep pressure even and breathe."
+      ],
+      [
+        "Stop",
+        "End before pain or shaking changes position."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Breathe through the hold.",
+    "secondary" : [
+      "Triceps",
+      "Core"
+    ],
+    "setup" : "Kick or walk up to a wall with your hands shoulder width and a clear space around you.",
+    "summary" : "Works your shoulders, with help from triceps and core.",
+    "tempo" : "Hold steady for the prescribed time; breathe instead of bracing harder every second."
+  },
+  {
+    "alternatives" : [
+      "Band Lateral Raise",
+      "Cable Lateral Raise",
+      "Dumbbell Front Raise",
+      "Band External Rotation"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-lateralRaise-dumbbells",
+    "cues" : [
+      "Lead with elbows.",
+      "Keep traps quiet.",
+      "Use control over load."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Raise your arms out to shoulder height, then lower slowly without swinging.",
+    "hold" : false,
+    "mistake" : "Using body swing to move a weight the shoulder cannot control.",
+    "movement" : "Raise your arms out to shoulder height, then lower slowly without swinging.",
+    "name" : "Dumbbell Lateral Raise",
+    "phases" : [
+      [
+        "Set",
+        "Light load and soft elbows."
+      ],
+      [
+        "Raise",
+        "Lift arms out without swinging."
+      ],
+      [
+        "Lower",
+        "Control the descent."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Lead with elbows.",
+    "secondary" : [
+
+    ],
+    "setup" : "Stand with light dumbbells by your sides, elbows slightly bent.",
+    "summary" : "Works your shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band Lateral Raise",
+      "Dumbbell Front Raise",
+      "Dumbbell Lateral Raise",
+      "Band External Rotation"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-cableLateralRaise-none",
+    "cues" : [
+      "Lead with elbows.",
+      "Keep traps quiet.",
+      "Use control over load."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Raise your arm out to shoulder height, then lower slowly against the cable.",
+    "hold" : false,
+    "mistake" : "Using body swing to move a weight the shoulder cannot control.",
+    "movement" : "Raise your arm out to shoulder height, then lower slowly against the cable.",
+    "name" : "Cable Lateral Raise",
+    "phases" : [
+      [
+        "Set",
+        "Light load and soft elbows."
+      ],
+      [
+        "Raise",
+        "Lift arms out without swinging."
+      ],
+      [
+        "Lower",
+        "Control the descent."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Lead with elbows.",
+    "secondary" : [
+
+    ],
+    "setup" : "Stand side-on to a low cable and hold the handle in your outside hand, elbow slightly bent.",
+    "summary" : "Works your shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Cable Lateral Raise",
+      "Dumbbell Front Raise",
+      "Dumbbell Lateral Raise",
+      "Band External Rotation"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-bandLateralRaise-none",
+    "cues" : [
+      "Lead with elbows.",
+      "Keep traps quiet.",
+      "Use control over load."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Band",
+    "execution" : "Raise your arms out to shoulder height, then lower slowly against the band.",
+    "hold" : false,
+    "mistake" : "Using body swing to move a weight the shoulder cannot control.",
+    "movement" : "Raise your arms out to shoulder height, then lower slowly against the band.",
+    "name" : "Band Lateral Raise",
+    "phases" : [
+      [
+        "Set",
+        "Light load and soft elbows."
+      ],
+      [
+        "Raise",
+        "Lift arms out without swinging."
+      ],
+      [
+        "Lower",
+        "Control the descent."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Lead with elbows.",
+    "secondary" : [
+
+    ],
+    "setup" : "Stand on the middle of a light band and hold an end in each hand.",
+    "summary" : "Works your shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band Lateral Raise",
+      "Cable Lateral Raise",
+      "Dumbbell Lateral Raise",
+      "Band External Rotation"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-frontRaise-dumbbells",
+    "cues" : [
+      "Stop at shoulder height.",
+      "Keep your ribs down.",
+      "Use control over load."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Raise your arms straight ahead to shoulder height, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Leaning back to swing the weights up.",
+    "movement" : "Raise your arms straight ahead to shoulder height, then lower slowly.",
+    "name" : "Dumbbell Front Raise",
+    "phases" : [
+      [
+        "Set",
+        "Light load and soft elbows."
+      ],
+      [
+        "Raise",
+        "Lift arms out without swinging."
+      ],
+      [
+        "Lower",
+        "Control the descent."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Stop at shoulder height.",
+    "secondary" : [
+
+    ],
+    "setup" : "Stand with light dumbbells in front of your thighs.",
+    "summary" : "Works your shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band Pull-Apart",
+      "Dumbbell Shrug",
+      "Face Pull",
+      "Band External Rotation"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-reverseFly-dumbbells",
+    "cues" : [
+      "Lead with the backs of your hands.",
+      "Keep your neck long.",
+      "Use a light load."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Open your arms wide until level with your shoulders, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Shrugging or jerking the weight up.",
+    "movement" : "Open your arms wide until level with your shoulders, then lower slowly.",
+    "name" : "Dumbbell Reverse Fly",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Lead with the backs of your hands.",
+    "secondary" : [
+      "Shoulders"
+    ],
+    "setup" : "Hinge forward with a flat back and let light dumbbells hang.",
+    "summary" : "Works your upper back, with help from shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band Row",
+      "Bent-Over Dumbbell Row",
+      "Bent-Over Row",
+      "Cable Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-facePull-none",
+    "cues" : [
+      "Elbows high and wide.",
+      "Finish with your hands beside your face.",
+      "Keep your ribs down."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Pull toward your face with your elbows high and wide, pause, then reach forward.",
+    "hold" : false,
+    "mistake" : "Leaning back and turning it into a row.",
+    "movement" : "Pull toward your face with your elbows high and wide, pause, then reach forward.",
+    "name" : "Face Pull",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Elbows high and wide.",
+    "secondary" : [
+      "Shoulders"
+    ],
+    "setup" : "Set a rope at about face height and step back until your arms are straight.",
+    "summary" : "Works your upper back, with help from shoulders.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Reverse Fly",
+      "Dumbbell Shrug",
+      "Face Pull",
+      "Band External Rotation"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-bandPullApart-none",
+    "cues" : [
+      "Lead with the backs of your hands.",
+      "Keep your neck long.",
+      "Use a light load."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Band",
+    "execution" : "Pull your hands apart until the band reaches your chest, then return slowly.",
+    "hold" : false,
+    "mistake" : "Shrugging or jerking the weight up.",
+    "movement" : "Pull your hands apart until the band reaches your chest, then return slowly.",
+    "name" : "Band Pull-Apart",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Lead with the backs of your hands.",
+    "secondary" : [
+      "Shoulders"
+    ],
+    "setup" : "Hold a light band in front of you at shoulder height with straight arms.",
+    "summary" : "Works your upper back, with help from shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band External Rotation",
+      "Band Pull-Apart",
+      "Cable Fly",
+      "Dumbbell Fly"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-externalRotation-none",
+    "cues" : [
+      "Elbow stays against your side.",
+      "Wrist stays straight.",
+      "Use a very light load."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Rotate your forearm away from your body without moving the elbow, then return slowly.",
+    "hold" : false,
+    "mistake" : "Letting the elbow drift away or twisting your trunk.",
+    "movement" : "Rotate your forearm away from your body without moving the elbow, then return slowly.",
+    "name" : "Cable External Rotation",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Elbow stays against your side.",
+    "secondary" : [
+
+    ],
+    "setup" : "Set the cable at elbow height and stand side-on, elbow bent 90 degrees and pinned to your side.",
+    "summary" : "Works your shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Cable External Rotation",
+      "Band Pull-Apart",
+      "Cable Fly",
+      "Dumbbell Fly"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-bandExternalRotation-none",
+    "cues" : [
+      "Elbow stays against your side.",
+      "Wrist stays straight.",
+      "Use a very light load."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Band",
+    "execution" : "Rotate your forearm away from your body without moving the elbow, then return slowly.",
+    "hold" : false,
+    "mistake" : "Letting the elbow drift away or twisting your trunk.",
+    "movement" : "Rotate your forearm away from your body without moving the elbow, then return slowly.",
+    "name" : "Band External Rotation",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Shoulders",
+    "primaryCue" : "Elbow stays against your side.",
+    "secondary" : [
+
+    ],
+    "setup" : "Anchor a light band at elbow height. Stand side-on with your elbow bent and pinned to your side.",
+    "summary" : "Works your shoulders.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band Pull-Apart",
+      "Dumbbell Reverse Fly",
+      "Band Curl",
+      "Band Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-shrug-dumbbells",
+    "cues" : [
+      "Straight up, straight down.",
+      "Arms stay long.",
+      "Pause at the top."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Lift your shoulders straight up toward your ears, pause, then lower. Don't roll them.",
+    "hold" : false,
+    "mistake" : "Rolling the shoulders or bending the elbows.",
+    "movement" : "Lift your shoulders straight up toward your ears, pause, then lower. Don't roll them.",
+    "name" : "Dumbbell Shrug",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Straight up, straight down.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Stand tall with a dumbbell in each hand, arms straight.",
+    "summary" : "Works your upper back, with help from forearms.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Bent-Over Dumbbell Row",
+      "Band Row",
+      "Cable Row",
+      "Chest-Supported Dumbbell Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-bentOverRow-barbell",
+    "cues" : [
+      "Elbows drive back.",
+      "Neck stays quiet.",
+      "Do not turn the rep into a shrug."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Pull the bar to your lower ribs, pause, then lower until your arms are long.",
+    "hold" : false,
+    "mistake" : "Yanking with momentum instead of controlling the shoulder blades.",
+    "movement" : "Pull the bar to your lower ribs, pause, then lower until your arms are long.",
+    "name" : "Bent-Over Row",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Elbows drive back.",
+    "secondary" : [
+      "Lats",
+      "Biceps",
+      "Lower back"
+    ],
+    "setup" : "Hinge forward with a flat back and let the bar hang at arm's length.",
+    "summary" : "Works your upper back, with help from lats, biceps and lower back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bent-Over Row",
+      "Band Row",
+      "Cable Row",
+      "Chest-Supported Dumbbell Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-bentOverRow-dumbbells",
+    "cues" : [
+      "Elbows drive back.",
+      "Neck stays quiet.",
+      "Do not turn the rep into a shrug."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Pull your elbows back past your ribs, pause, then lower until your arms are long.",
+    "hold" : false,
+    "mistake" : "Yanking with momentum instead of controlling the shoulder blades.",
+    "movement" : "Pull your elbows back past your ribs, pause, then lower until your arms are long.",
+    "name" : "Bent-Over Dumbbell Row",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Elbows drive back.",
+    "secondary" : [
+      "Lats",
+      "Biceps",
+      "Lower back"
+    ],
+    "setup" : "Hinge forward with a flat back and let the dumbbells hang.",
+    "summary" : "Works your upper back, with help from lats, biceps and lower back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Band Row",
+      "Bent-Over Dumbbell Row",
+      "Bent-Over Row",
+      "Cable Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-oneArmRow-dumbbellNear",
+    "cues" : [
+      "Elbows drive back.",
+      "Neck stays quiet.",
+      "Do not turn the rep into a shrug."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Pull the dumbbell toward your hip without twisting, then lower until your arm is long.",
+    "hold" : false,
+    "mistake" : "Yanking with momentum instead of controlling the shoulder blades.",
+    "movement" : "Pull the dumbbell toward your hip without twisting, then lower until your arm is long.",
+    "name" : "One-Arm Dumbbell Row",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Lats",
+    "primaryCue" : "Elbows drive back.",
+    "secondary" : [
+      "Upper back",
+      "Biceps"
+    ],
+    "setup" : "Put one hand and the same-side knee on a bench, back flat, other foot on the floor.",
+    "summary" : "Works your lats, with help from upper back and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Chest-Supported Dumbbell Row",
+      "Band Row",
+      "Bent-Over Dumbbell Row",
+      "Bent-Over Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-chestSupportedRow-bar",
+    "cues" : [
+      "Elbows drive back.",
+      "Neck stays quiet.",
+      "Do not turn the rep into a shrug."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Machine",
+    "execution" : "Pull your elbows back past your ribs with your chest on the pad, then return slowly.",
+    "hold" : false,
+    "mistake" : "Yanking with momentum instead of controlling the shoulder blades.",
+    "movement" : "Pull your elbows back past your ribs with your chest on the pad, then return slowly.",
+    "name" : "Chest-Supported Row",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Elbows drive back.",
+    "secondary" : [
+      "Lats",
+      "Biceps"
+    ],
+    "setup" : "Lie chest-down on the pad and grip the handles with long arms.",
+    "summary" : "Works your upper back, with help from lats and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Chest-Supported Row",
+      "Band Row",
+      "Bent-Over Dumbbell Row",
+      "Bent-Over Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-chestSupportedRow-dumbbells",
+    "cues" : [
+      "Elbows drive back.",
+      "Neck stays quiet.",
+      "Do not turn the rep into a shrug."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Pull your elbows back past your ribs with your chest on the pad, then lower.",
+    "hold" : false,
+    "mistake" : "Yanking with momentum instead of controlling the shoulder blades.",
+    "movement" : "Pull your elbows back past your ribs with your chest on the pad, then lower.",
+    "name" : "Chest-Supported Dumbbell Row",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Elbows drive back.",
+    "secondary" : [
+      "Lats",
+      "Biceps"
+    ],
+    "setup" : "Lie chest-down on an incline bench with the dumbbells hanging.",
+    "summary" : "Works your upper back, with help from lats and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Band Row",
+      "Bent-Over Dumbbell Row",
+      "Bent-Over Row",
+      "Chest-Supported Dumbbell Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-cableRow-none",
+    "cues" : [
+      "Elbows drive back.",
+      "Neck stays quiet.",
+      "Do not turn the rep into a shrug."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Pull the handle to your lower ribs as you sit tall, then reach forward slowly.",
+    "hold" : false,
+    "mistake" : "Yanking with momentum instead of controlling the shoulder blades.",
+    "movement" : "Pull the handle to your lower ribs as you sit tall, then reach forward slowly.",
+    "name" : "Cable Row",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Elbows drive back.",
+    "secondary" : [
+      "Lats",
+      "Biceps"
+    ],
+    "setup" : "Sit with your feet on the plate, knees soft, and reach forward with a long back.",
+    "summary" : "Works your upper back, with help from lats and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Bent-Over Dumbbell Row",
+      "Bent-Over Row",
+      "Cable Row",
+      "Chest-Supported Dumbbell Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-bandRow-none",
+    "cues" : [
+      "Elbows drive back.",
+      "Neck stays quiet.",
+      "Do not turn the rep into a shrug."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Band",
+    "execution" : "Pull your hands to your ribs, pause, then return until your arms are long.",
+    "hold" : false,
+    "mistake" : "Yanking with momentum instead of controlling the shoulder blades.",
+    "movement" : "Pull your hands to your ribs, pause, then return until your arms are long.",
+    "name" : "Band Row",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Elbows drive back.",
+    "secondary" : [
+      "Lats",
+      "Biceps"
+    ],
+    "setup" : "Anchor a band at about chest height and step back until it is snug.",
+    "summary" : "Works your upper back, with help from lats and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Band Row",
+      "Bent-Over Dumbbell Row",
+      "Bent-Over Row",
+      "Cable Row"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-invertedRow-none",
+    "cues" : [
+      "Elbows drive back.",
+      "Neck stays quiet.",
+      "Do not turn the rep into a shrug."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Pull your chest to the bar, then lower until your arms are straight. Bend your knees to make it easier.",
+    "hold" : false,
+    "mistake" : "Yanking with momentum instead of controlling the shoulder blades.",
+    "movement" : "Pull your chest to the bar, then lower until your arms are straight. Bend your knees to make it easier.",
+    "name" : "Inverted Row",
+    "phases" : [
+      [
+        "Reach",
+        "Start long without losing posture."
+      ],
+      [
+        "Pull",
+        "Drive elbows toward the ribs."
+      ],
+      [
+        "Return",
+        "Lengthen arms without dropping control."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Elbows drive back.",
+    "secondary" : [
+      "Lats",
+      "Biceps",
+      "Core"
+    ],
+    "setup" : "Hang under a fixed bar with your heels on the floor and body straight.",
+    "summary" : "Works your upper back, with help from lats, biceps and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Farmer Carry",
+      "Band Row",
+      "Bent-Over Dumbbell Row",
+      "Bent-Over Row"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-towelRowHold-none",
+    "cues" : [
+      "Breathe through the hold.",
+      "Keep joints stacked.",
+      "End the set before position breaks."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Bodyweight",
+    "execution" : "Pull back hard on the towel while your feet hold it still. Keep breathing. Count seconds, not reps.",
+    "hold" : true,
+    "mistake" : "Holding past the point where alignment and breathing are still controlled.",
+    "movement" : "Pull back hard on the towel while your feet hold it still. Keep breathing. Count seconds, not reps.",
+    "name" : "Towel Row Isometric",
+    "phases" : [
+      [
+        "Set",
+        "Stack joints and find a stable position."
+      ],
+      [
+        "Hold",
+        "Keep pressure even and breathe."
+      ],
+      [
+        "Stop",
+        "End before pain or shaking changes position."
+      ]
+    ],
+    "primary" : "Upper back",
+    "primaryCue" : "Breathe through the hold.",
+    "secondary" : [
+      "Lats",
+      "Biceps"
+    ],
+    "setup" : "Sit tall on the floor and loop a towel around your feet.",
+    "summary" : "Works your upper back, with help from lats and biceps.",
+    "tempo" : "Hold steady for the prescribed time; breathe instead of bracing harder every second."
+  },
+  {
+    "alternatives" : [
+      "Cable Pulldown",
+      "Assisted Pull-Up",
+      "Chin-Up",
+      "Pull-Up"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-latPulldown-bar",
+    "cues" : [
+      "Elbows move toward pockets.",
+      "Chest stays tall.",
+      "Use assistance or less load if reps turn jerky."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Pull the bar to your upper chest, elbows down, then let your arms go long.",
+    "hold" : false,
+    "mistake" : "Pulling behind the neck or leaning back to turn it into a row.",
+    "movement" : "Pull the bar to your upper chest, elbows down, then let your arms go long.",
+    "name" : "Lat Pulldown",
+    "phases" : [
+      [
+        "Set",
+        "Ribs controlled and shoulders not shrugged."
+      ],
+      [
+        "Pull",
+        "Move elbows down toward pockets."
+      ],
+      [
+        "Return",
+        "Let arms lengthen under control."
+      ]
+    ],
+    "primary" : "Lats",
+    "primaryCue" : "Elbows move toward pockets.",
+    "secondary" : [
+      "Upper back",
+      "Biceps"
+    ],
+    "setup" : "Sit with your thighs under the pad and grip the bar just wider than your shoulders.",
+    "summary" : "Works your lats, with help from upper back and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Lat Pulldown",
+      "Assisted Pull-Up",
+      "Chin-Up",
+      "Pull-Up"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-latPulldown-bar",
+    "cues" : [
+      "Elbows move toward pockets.",
+      "Chest stays tall.",
+      "Use assistance or less load if reps turn jerky."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Pull the handle to your upper chest, elbows close, then let your arms go long.",
+    "hold" : false,
+    "mistake" : "Pulling behind the neck or leaning back to turn it into a row.",
+    "movement" : "Pull the handle to your upper chest, elbows close, then let your arms go long.",
+    "name" : "Cable Pulldown",
+    "phases" : [
+      [
+        "Set",
+        "Ribs controlled and shoulders not shrugged."
+      ],
+      [
+        "Pull",
+        "Move elbows down toward pockets."
+      ],
+      [
+        "Return",
+        "Let arms lengthen under control."
+      ]
+    ],
+    "primary" : "Lats",
+    "primaryCue" : "Elbows move toward pockets.",
+    "secondary" : [
+      "Upper back",
+      "Biceps"
+    ],
+    "setup" : "Sit with your thighs under the pad and take a close or neutral grip.",
+    "summary" : "Works your lats, with help from upper back and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Pullover",
+      "Assisted Pull-Up",
+      "Cable Pulldown",
+      "Chin-Up"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-straightArmPulldown-bar",
+    "cues" : [
+      "Arms stay nearly straight.",
+      "Ribs stay down.",
+      "Stop before your shoulders pinch."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Sweep the bar down to your thighs without bending your elbows, then return slowly.",
+    "hold" : false,
+    "mistake" : "Arching your back to reach further.",
+    "movement" : "Sweep the bar down to your thighs without bending your elbows, then return slowly.",
+    "name" : "Straight-Arm Pulldown",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Lats",
+    "primaryCue" : "Arms stay nearly straight.",
+    "secondary" : [
+      "Core"
+    ],
+    "setup" : "Face a high cable, lean slightly forward and reach up with nearly straight arms.",
+    "summary" : "Works your lats, with help from core.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Chin-Up",
+      "Assisted Pull-Up",
+      "Cable Pulldown",
+      "Lat Pulldown"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-pullUp-none",
+    "cues" : [
+      "Elbows move toward pockets.",
+      "Chest stays tall.",
+      "Use assistance or less load if reps turn jerky."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Pull until your chin clears the bar, then lower until your arms are straight.",
+    "hold" : false,
+    "mistake" : "Pulling behind the neck or leaning back to turn it into a row.",
+    "movement" : "Pull until your chin clears the bar, then lower until your arms are straight.",
+    "name" : "Pull-Up",
+    "phases" : [
+      [
+        "Set",
+        "Ribs controlled and shoulders not shrugged."
+      ],
+      [
+        "Pull",
+        "Move elbows down toward pockets."
+      ],
+      [
+        "Return",
+        "Let arms lengthen under control."
+      ]
+    ],
+    "primary" : "Lats",
+    "primaryCue" : "Elbows move toward pockets.",
+    "secondary" : [
+      "Upper back",
+      "Biceps"
+    ],
+    "setup" : "Hang with palms facing away, hands just wider than your shoulders.",
+    "summary" : "Works your lats, with help from upper back and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Pull-Up",
+      "Assisted Pull-Up",
+      "Cable Pulldown",
+      "Lat Pulldown"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-chinUp-none",
+    "cues" : [
+      "Elbows move toward pockets.",
+      "Chest stays tall.",
+      "Use assistance or less load if reps turn jerky."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Pull until your chin clears the bar, then lower until your arms are straight.",
+    "hold" : false,
+    "mistake" : "Pulling behind the neck or leaning back to turn it into a row.",
+    "movement" : "Pull until your chin clears the bar, then lower until your arms are straight.",
+    "name" : "Chin-Up",
+    "phases" : [
+      [
+        "Set",
+        "Ribs controlled and shoulders not shrugged."
+      ],
+      [
+        "Pull",
+        "Move elbows down toward pockets."
+      ],
+      [
+        "Return",
+        "Let arms lengthen under control."
+      ]
+    ],
+    "primary" : "Lats",
+    "primaryCue" : "Elbows move toward pockets.",
+    "secondary" : [
+      "Biceps",
+      "Upper back"
+    ],
+    "setup" : "Hang with palms facing you, hands about shoulder width.",
+    "summary" : "Works your lats, with help from biceps and upper back.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Cable Pulldown",
+      "Chin-Up",
+      "Lat Pulldown",
+      "Pull-Up"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-assistedPullUp-none",
+    "cues" : [
+      "Elbows move toward pockets.",
+      "Chest stays tall.",
+      "Use assistance or less load if reps turn jerky."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Pull until your chin clears the bar, then take your time lowering.",
+    "hold" : false,
+    "mistake" : "Pulling behind the neck or leaning back to turn it into a row.",
+    "movement" : "Pull until your chin clears the bar, then take your time lowering.",
+    "name" : "Assisted Pull-Up",
+    "phases" : [
+      [
+        "Set",
+        "Ribs controlled and shoulders not shrugged."
+      ],
+      [
+        "Pull",
+        "Move elbows down toward pockets."
+      ],
+      [
+        "Return",
+        "Let arms lengthen under control."
+      ]
+    ],
+    "primary" : "Lats",
+    "primaryCue" : "Elbows move toward pockets.",
+    "secondary" : [
+      "Upper back",
+      "Biceps"
+    ],
+    "setup" : "Loop a strong band over the bar and stand in it, or use an assisted machine.",
+    "summary" : "Works your lats, with help from upper back and biceps.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Straight-Arm Pulldown",
+      "Assisted Pull-Up",
+      "Cable Fly",
+      "Cable Pulldown"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-pullover-dumbbellNear",
+    "cues" : [
+      "Arms stay nearly straight.",
+      "Ribs stay down.",
+      "Stop before your shoulders pinch."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Lower it behind your head with nearly straight arms as far as is comfortable, then bring it back.",
+    "hold" : false,
+    "mistake" : "Arching your back to reach further.",
+    "movement" : "Lower it behind your head with nearly straight arms as far as is comfortable, then bring it back.",
+    "name" : "Dumbbell Pullover",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Lats",
+    "primaryCue" : "Arms stay nearly straight.",
+    "secondary" : [
+      "Chest",
+      "Triceps"
+    ],
+    "setup" : "Lie on a bench holding one dumbbell over your chest with both hands.",
+    "summary" : "Works your lats, with help from chest and triceps.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Hip Thrust",
+      "Dumbbell Hip Thrust",
+      "Single-Leg Glute Bridge",
+      "Cable Glute Kickback"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-gluteBridge-none",
+    "cues" : [
+      "Ribs stay down.",
+      "Finish with glutes, not low back.",
+      "Pause briefly at the top."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Push through your heels until shoulders, hips and knees line up, pause, then lower.",
+    "hold" : false,
+    "mistake" : "Overarching the back at the top instead of using the glutes.",
+    "movement" : "Push through your heels until shoulders, hips and knees line up, pause, then lower.",
+    "name" : "Glute Bridge",
+    "phases" : [
+      [
+        "Set",
+        "Ribs and pelvis quiet."
+      ],
+      [
+        "Lift",
+        "Use glutes to raise hips."
+      ],
+      [
+        "Lower",
+        "Return without arching the low back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Ribs stay down.",
+    "secondary" : [
+      "Hamstrings"
+    ],
+    "setup" : "Lie on your back with knees bent and feet flat, close enough that your shins finish upright.",
+    "summary" : "Works your glutes, with help from hamstrings.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Hip Thrust",
+      "Dumbbell Hip Thrust",
+      "Glute Bridge",
+      "Kettlebell Swing"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-singleLegGluteBridge-none",
+    "cues" : [
+      "Ribs stay down.",
+      "Finish with glutes, not low back.",
+      "Pause briefly at the top."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Lift with the planted leg, keep your hips level, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Overarching the back at the top instead of using the glutes.",
+    "movement" : "Lift with the planted leg, keep your hips level, then lower slowly.",
+    "name" : "Single-Leg Glute Bridge",
+    "phases" : [
+      [
+        "Set",
+        "Ribs and pelvis quiet."
+      ],
+      [
+        "Lift",
+        "Use glutes to raise hips."
+      ],
+      [
+        "Lower",
+        "Return without arching the low back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Ribs stay down.",
+    "secondary" : [
+      "Hamstrings",
+      "Core"
+    ],
+    "setup" : "Set up as for a glute bridge, then hold one leg out straight.",
+    "summary" : "Works your glutes, with help from hamstrings and core.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Hip Thrust",
+      "Glute Bridge",
+      "Single-Leg Glute Bridge",
+      "Cable Glute Kickback"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-hipThrust-dumbbellHips",
+    "cues" : [
+      "Ribs stay down.",
+      "Finish with glutes, not low back.",
+      "Pause briefly at the top."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Drive your hips up until your trunk is level and shins are upright, pause, then lower.",
+    "hold" : false,
+    "mistake" : "Overarching the back at the top instead of using the glutes.",
+    "movement" : "Drive your hips up until your trunk is level and shins are upright, pause, then lower.",
+    "name" : "Dumbbell Hip Thrust",
+    "phases" : [
+      [
+        "Set",
+        "Ribs and pelvis quiet."
+      ],
+      [
+        "Lift",
+        "Use glutes to raise hips."
+      ],
+      [
+        "Lower",
+        "Return without arching the low back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Ribs stay down.",
+    "secondary" : [
+      "Hamstrings"
+    ],
+    "setup" : "Rest your shoulder blades on a bench and hold a dumbbell across your hips.",
+    "summary" : "Works your glutes, with help from hamstrings.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Hip Thrust",
+      "Glute Bridge",
+      "Single-Leg Glute Bridge",
+      "Cable Glute Kickback"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-hipThrust-barbellHips",
+    "cues" : [
+      "Ribs stay down.",
+      "Finish with glutes, not low back.",
+      "Pause briefly at the top."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Drive your hips up until your trunk is level and shins are upright, pause, then lower.",
+    "hold" : false,
+    "mistake" : "Overarching the back at the top instead of using the glutes.",
+    "movement" : "Drive your hips up until your trunk is level and shins are upright, pause, then lower.",
+    "name" : "Barbell Hip Thrust",
+    "phases" : [
+      [
+        "Set",
+        "Ribs and pelvis quiet."
+      ],
+      [
+        "Lift",
+        "Use glutes to raise hips."
+      ],
+      [
+        "Lower",
+        "Return without arching the low back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Ribs stay down.",
+    "secondary" : [
+      "Hamstrings"
+    ],
+    "setup" : "Rest your shoulder blades on a bench with a padded bar across your hips.",
+    "summary" : "Works your glutes, with help from hamstrings.",
+    "tempo" : "Lower with control, pause if position changes, then return without rushing."
+  },
+  {
+    "alternatives" : [
+      "Cable Hip Abduction",
+      "Barbell Hip Thrust",
+      "Dumbbell Deadlift",
+      "Dumbbell Hip Thrust"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-gluteKickback-none",
+    "cues" : [
+      "Hips stay square.",
+      "Move only from the hip.",
+      "Return slowly."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Push that leg straight back without arching your lower back, then return slowly.",
+    "hold" : false,
+    "mistake" : "Leaning or arching your back to move the leg further.",
+    "movement" : "Push that leg straight back without arching your lower back, then return slowly.",
+    "name" : "Cable Glute Kickback",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Hips stay square.",
+    "secondary" : [
+      "Hamstrings"
+    ],
+    "setup" : "Attach a cuff to one ankle, face the machine and hold on.",
+    "summary" : "Works your glutes, with help from hamstrings.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Cable Glute Kickback",
+      "Barbell Hip Thrust",
+      "Dumbbell Deadlift",
+      "Dumbbell Hip Thrust"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-hipAbduction-none",
+    "cues" : [
+      "Hips stay square.",
+      "Move only from the hip.",
+      "Return slowly."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Move that leg out to the side without leaning, then return slowly.",
+    "hold" : false,
+    "mistake" : "Leaning or arching your back to move the leg further.",
+    "movement" : "Move that leg out to the side without leaning, then return slowly.",
+    "name" : "Cable Hip Abduction",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Glutes",
+    "primaryCue" : "Hips stay square.",
+    "secondary" : [
+
+    ],
+    "setup" : "Stand side-on with the cuff on your outside ankle and hold on for balance.",
+    "summary" : "Works your glutes.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Seated Leg Curl",
+      "Barbell Deadlift",
+      "Dumbbell Romanian Deadlift",
+      "Good Morning"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-legCurl-none",
+    "cues" : [
+      "Hips stay pinned.",
+      "Move smoothly both ways.",
+      "Keep the last reps clean."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Machine",
+    "execution" : "Curl your heels toward you with your hips down, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Lifting the hips or rushing the lowering phase.",
+    "movement" : "Curl your heels toward you with your hips down, then lower slowly.",
+    "name" : "Leg Curl",
+    "phases" : [
+      [
+        "Set",
+        "Hips steady and ribs controlled."
+      ],
+      [
+        "Curl",
+        "Pull heels toward the body smoothly."
+      ],
+      [
+        "Return",
+        "Straighten slowly without dropping hips."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips stay pinned.",
+    "secondary" : [
+      "Calves"
+    ],
+    "setup" : "Lie face down with your knees just past the pad edge and the roller above your heels.",
+    "summary" : "Works your hamstrings, with help from calves.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Leg Curl",
+      "Barbell Deadlift",
+      "Dumbbell Romanian Deadlift",
+      "Good Morning"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-seatedLegCurl-none",
+    "cues" : [
+      "Hips stay pinned.",
+      "Move smoothly both ways.",
+      "Keep the last reps clean."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Machine",
+    "execution" : "Pull your heels down and back, pause, then return slowly.",
+    "hold" : false,
+    "mistake" : "Lifting the hips or rushing the lowering phase.",
+    "movement" : "Pull your heels down and back, pause, then return slowly.",
+    "name" : "Seated Leg Curl",
+    "phases" : [
+      [
+        "Set",
+        "Hips steady and ribs controlled."
+      ],
+      [
+        "Curl",
+        "Pull heels toward the body smoothly."
+      ],
+      [
+        "Return",
+        "Straighten slowly without dropping hips."
+      ]
+    ],
+    "primary" : "Hamstrings",
+    "primaryCue" : "Hips stay pinned.",
+    "secondary" : [
+      "Calves"
+    ],
+    "setup" : "Line your knees up with the machine's pivot, roller behind your lower legs.",
+    "summary" : "Works your hamstrings, with help from calves.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Back Squat",
+      "Bodyweight Squat",
+      "Box Squat",
+      "Chair Squat"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-legExtension-none",
+    "cues" : [
+      "Hips stay down in the seat.",
+      "Lift smoothly.",
+      "Lower slower than you lift."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Machine",
+    "execution" : "Straighten your knees smoothly, pause, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Kicking the weight up and dropping it.",
+    "movement" : "Straighten your knees smoothly, pause, then lower slowly.",
+    "name" : "Leg Extension",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Quads",
+    "primaryCue" : "Hips stay down in the seat.",
+    "secondary" : [
+
+    ],
+    "setup" : "Line your knees up with the machine's pivot, roller on the front of your ankles.",
+    "summary" : "Works your quads.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Calf Raise",
+      "Seated Calf Raise",
+      "Leg Curl",
+      "Seated Leg Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-calfRaise-none",
+    "cues" : [
+      "Rise straight up.",
+      "Pause at the top.",
+      "Lower slower than you lift."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Rise as high as you can, pause, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Bouncing through short reps without controlling the bottom position.",
+    "movement" : "Rise as high as you can, pause, then lower slowly.",
+    "name" : "Calf Raise",
+    "phases" : [
+      [
+        "Set",
+        "Stand tall with pressure through the forefoot."
+      ],
+      [
+        "Rise",
+        "Lift heels fully and pause."
+      ],
+      [
+        "Lower",
+        "Lower slowly to the bottom."
+      ]
+    ],
+    "primary" : "Calves",
+    "primaryCue" : "Rise straight up.",
+    "secondary" : [
+
+    ],
+    "setup" : "Stand tall with your weight over the balls of your feet. Hold a wall if you need to.",
+    "summary" : "Works your calves.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Calf Raise",
+      "Seated Calf Raise",
+      "Leg Curl",
+      "Seated Leg Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-calfRaise-dumbbells",
+    "cues" : [
+      "Rise straight up.",
+      "Pause at the top.",
+      "Lower slower than you lift."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Rise as high as you can, pause, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Bouncing through short reps without controlling the bottom position.",
+    "movement" : "Rise as high as you can, pause, then lower slowly.",
+    "name" : "Dumbbell Calf Raise",
+    "phases" : [
+      [
+        "Set",
+        "Stand tall with pressure through the forefoot."
+      ],
+      [
+        "Rise",
+        "Lift heels fully and pause."
+      ],
+      [
+        "Lower",
+        "Lower slowly to the bottom."
+      ]
+    ],
+    "primary" : "Calves",
+    "primaryCue" : "Rise straight up.",
+    "secondary" : [
+
+    ],
+    "setup" : "Stand tall with a dumbbell in each hand.",
+    "summary" : "Works your calves.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Calf Raise",
+      "Dumbbell Calf Raise",
+      "Leg Curl",
+      "Seated Leg Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-seatedCalfRaise-dumbbells",
+    "cues" : [
+      "Rise straight up.",
+      "Pause at the top.",
+      "Lower slower than you lift."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Raise your heels as high as you can, pause, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Bouncing through short reps without controlling the bottom position.",
+    "movement" : "Raise your heels as high as you can, pause, then lower slowly.",
+    "name" : "Seated Calf Raise",
+    "phases" : [
+      [
+        "Set",
+        "Stand tall with pressure through the forefoot."
+      ],
+      [
+        "Rise",
+        "Lift heels fully and pause."
+      ],
+      [
+        "Lower",
+        "Lower slowly to the bottom."
+      ]
+    ],
+    "primary" : "Calves",
+    "primaryCue" : "Rise straight up.",
+    "secondary" : [
+
+    ],
+    "setup" : "Sit with your knees bent 90 degrees and a dumbbell on each thigh near the knee.",
+    "summary" : "Works your calves.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Curl",
+      "Hammer Curl",
+      "Band Curl",
+      "Cable Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-curl-dumbbells",
+    "cues" : [
+      "Upper arms stay still.",
+      "Wrists stay straight.",
+      "Lower until your arms are nearly straight."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Curl the weights up without swinging, then lower until your arms are straight.",
+    "hold" : false,
+    "mistake" : "Swinging your trunk or letting your elbows drift forward to finish the rep.",
+    "movement" : "Curl the weights up without swinging, then lower until your arms are straight.",
+    "name" : "Dumbbell Curl",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Biceps",
+    "primaryCue" : "Upper arms stay still.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Stand tall with palms facing forward and elbows by your sides.",
+    "summary" : "Works your biceps, with help from forearms.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Curl",
+      "Dumbbell Curl",
+      "Band Curl",
+      "Cable Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-hammerCurl-dumbbells",
+    "cues" : [
+      "Upper arms stay still.",
+      "Wrists stay straight.",
+      "Lower until your arms are nearly straight."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Curl with your thumbs up the whole way, then lower until your arms are straight.",
+    "hold" : false,
+    "mistake" : "Swinging your trunk or letting your elbows drift forward to finish the rep.",
+    "movement" : "Curl with your thumbs up the whole way, then lower until your arms are straight.",
+    "name" : "Hammer Curl",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Biceps",
+    "primaryCue" : "Upper arms stay still.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Stand tall with palms facing each other and elbows by your sides.",
+    "summary" : "Works your biceps, with help from forearms.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Curl",
+      "Hammer Curl",
+      "Band Curl",
+      "Cable Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-curl-barbell",
+    "cues" : [
+      "Upper arms stay still.",
+      "Wrists stay straight.",
+      "Lower until your arms are nearly straight."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Curl without letting your elbows drift forward, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Swinging your trunk or letting your elbows drift forward to finish the rep.",
+    "movement" : "Curl without letting your elbows drift forward, then lower slowly.",
+    "name" : "Barbell Curl",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Biceps",
+    "primaryCue" : "Upper arms stay still.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Hold the bar with palms up at about shoulder width.",
+    "summary" : "Works your biceps, with help from forearms.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band Curl",
+      "Barbell Curl",
+      "Cable Curl",
+      "Dumbbell Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-inclineCurl-dumbbells",
+    "cues" : [
+      "Upper arms stay still.",
+      "Wrists stay straight.",
+      "Lower until your arms are nearly straight."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Curl with your upper arms still, then lower until your arms are straight.",
+    "hold" : false,
+    "mistake" : "Swinging your trunk or letting your elbows drift forward to finish the rep.",
+    "movement" : "Curl with your upper arms still, then lower until your arms are straight.",
+    "name" : "Incline Dumbbell Curl",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Biceps",
+    "primaryCue" : "Upper arms stay still.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Sit back on an incline bench and let your arms hang straight down.",
+    "summary" : "Works your biceps, with help from forearms.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band Curl",
+      "Barbell Curl",
+      "Cable Curl",
+      "Dumbbell Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-preacherCurl-ezBar",
+    "cues" : [
+      "Upper arms stay still.",
+      "Wrists stay straight.",
+      "Lower until your arms are nearly straight."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Curl up, then lower slowly. Stop just short of locking your elbows.",
+    "hold" : false,
+    "mistake" : "Swinging your trunk or letting your elbows drift forward to finish the rep.",
+    "movement" : "Curl up, then lower slowly. Stop just short of locking your elbows.",
+    "name" : "Preacher Curl",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Biceps",
+    "primaryCue" : "Upper arms stay still.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Rest the backs of your upper arms on the pad.",
+    "summary" : "Works your biceps, with help from forearms.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Band Curl",
+      "Barbell Curl",
+      "Dumbbell Curl",
+      "Hammer Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-cableCurl-bar",
+    "cues" : [
+      "Upper arms stay still.",
+      "Wrists stay straight.",
+      "Lower until your arms are nearly straight."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Curl the bar up without swinging, then lower slowly against the cable.",
+    "hold" : false,
+    "mistake" : "Swinging your trunk or letting your elbows drift forward to finish the rep.",
+    "movement" : "Curl the bar up without swinging, then lower slowly against the cable.",
+    "name" : "Cable Curl",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Biceps",
+    "primaryCue" : "Upper arms stay still.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Stand facing a low cable with your elbows by your sides.",
+    "summary" : "Works your biceps, with help from forearms.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Barbell Curl",
+      "Cable Curl",
+      "Dumbbell Curl",
+      "Hammer Curl"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-bandCurl-none",
+    "cues" : [
+      "Upper arms stay still.",
+      "Wrists stay straight.",
+      "Lower until your arms are nearly straight."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Band",
+    "execution" : "Curl up, then lower slowly against the band.",
+    "hold" : false,
+    "mistake" : "Swinging your trunk or letting your elbows drift forward to finish the rep.",
+    "movement" : "Curl up, then lower slowly against the band.",
+    "name" : "Band Curl",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Biceps",
+    "primaryCue" : "Upper arms stay still.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Stand on the band and hold an end in each hand, palms up.",
+    "summary" : "Works your biceps, with help from forearms.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Kickback",
+      "Lying Triceps Extension",
+      "Overhead Triceps Extension",
+      "Dumbbell Pullover"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-pushdown-bar",
+    "cues" : [
+      "Only your elbows move.",
+      "Finish with straight arms.",
+      "Bend slowly on the way back."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Cable",
+    "execution" : "Push down until your arms are straight, then let the bar rise to about chest height.",
+    "hold" : false,
+    "mistake" : "Letting your upper arms move, which turns the rep into a press or a swing.",
+    "movement" : "Push down until your arms are straight, then let the bar rise to about chest height.",
+    "name" : "Triceps Pushdown",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Triceps",
+    "primaryCue" : "Only your elbows move.",
+    "secondary" : [
+
+    ],
+    "setup" : "Face a high cable with your elbows pinned to your sides.",
+    "summary" : "Works your triceps.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Kickback",
+      "Lying Triceps Extension",
+      "Triceps Pushdown",
+      "Dumbbell Pullover"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-overheadExtension-dumbbellNear",
+    "cues" : [
+      "Only your elbows move.",
+      "Finish with straight arms.",
+      "Bend slowly on the way back."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Lower it behind your head with your upper arms still, then straighten your arms.",
+    "hold" : false,
+    "mistake" : "Letting your upper arms move, which turns the rep into a press or a swing.",
+    "movement" : "Lower it behind your head with your upper arms still, then straighten your arms.",
+    "name" : "Overhead Triceps Extension",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Triceps",
+    "primaryCue" : "Only your elbows move.",
+    "secondary" : [
+
+    ],
+    "setup" : "Hold one dumbbell overhead with both hands, ribs down.",
+    "summary" : "Works your triceps.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Dumbbell Kickback",
+      "Overhead Triceps Extension",
+      "Triceps Pushdown",
+      "Dumbbell Pullover"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-skullCrusher-ezBar",
+    "cues" : [
+      "Only your elbows move.",
+      "Finish with straight arms.",
+      "Bend slowly on the way back."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Barbell",
+    "execution" : "Bend only your elbows to lower the bar just behind the top of your head, then straighten.",
+    "hold" : false,
+    "mistake" : "Letting your upper arms move, which turns the rep into a press or a swing.",
+    "movement" : "Bend only your elbows to lower the bar just behind the top of your head, then straighten.",
+    "name" : "Lying Triceps Extension",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Triceps",
+    "primaryCue" : "Only your elbows move.",
+    "secondary" : [
+
+    ],
+    "setup" : "Lie on a bench with the bar over your shoulders and arms straight.",
+    "summary" : "Works your triceps.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Lying Triceps Extension",
+      "Overhead Triceps Extension",
+      "Triceps Pushdown",
+      "Dumbbell Pullover"
+    ],
+    "breathing" : "Use steady breathing; do not hold your breath for light accessory work.",
+    "clip" : "demo-kickback-dumbbellNear",
+    "cues" : [
+      "Only your elbows move.",
+      "Finish with straight arms.",
+      "Bend slowly on the way back."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Dumbbell",
+    "execution" : "Straighten your elbow behind you, pause, then bend it slowly.",
+    "hold" : false,
+    "mistake" : "Letting your upper arms move, which turns the rep into a press or a swing.",
+    "movement" : "Straighten your elbow behind you, pause, then bend it slowly.",
+    "name" : "Dumbbell Kickback",
+    "phases" : [
+      [
+        "Set",
+        "Fix everything except the joint that moves."
+      ],
+      [
+        "Lift",
+        "Move smoothly to the end of your range."
+      ],
+      [
+        "Lower",
+        "Take longer on the way back."
+      ]
+    ],
+    "primary" : "Triceps",
+    "primaryCue" : "Only your elbows move.",
+    "secondary" : [
+
+    ],
+    "setup" : "Support yourself on a bench and hold your upper arm level with your trunk.",
+    "summary" : "Works your triceps.",
+    "tempo" : "Use a smooth lift, brief pause, and slower lower. No bouncing."
+  },
+  {
+    "alternatives" : [
+      "Side Plank",
+      "Wall Handstand Hold",
+      "Farmer Carry",
+      "Towel Row Isometric"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-plank-none",
+    "cues" : [
+      "Breathe through the hold.",
+      "Keep joints stacked.",
+      "End the set before position breaks."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Bodyweight",
+    "execution" : "Hold one straight line from head to heels. Keep breathing. Count seconds, not reps.",
+    "hold" : true,
+    "mistake" : "Holding past the point where alignment and breathing are still controlled.",
+    "movement" : "Hold one straight line from head to heels. Keep breathing. Count seconds, not reps.",
+    "name" : "Plank",
+    "phases" : [
+      [
+        "Set",
+        "Stack joints and find a stable position."
+      ],
+      [
+        "Hold",
+        "Keep pressure even and breathe."
+      ],
+      [
+        "Stop",
+        "End before pain or shaking changes position."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Breathe through the hold.",
+    "secondary" : [
+      "Shoulders"
+    ],
+    "setup" : "Rest on your forearms with your elbows under your shoulders and legs straight.",
+    "summary" : "Works your core, with help from shoulders.",
+    "tempo" : "Hold steady for the prescribed time; breathe instead of bracing harder every second."
+  },
+  {
+    "alternatives" : [
+      "Plank",
+      "Wall Handstand Hold",
+      "Farmer Carry",
+      "Towel Row Isometric"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-sidePlank-none",
+    "cues" : [
+      "Breathe through the hold.",
+      "Keep joints stacked.",
+      "End the set before position breaks."
+    ],
+    "duration" : 3.6,
+    "equipment" : "Bodyweight",
+    "execution" : "Lift your hips into one straight line and hold. Count seconds, not reps.",
+    "hold" : true,
+    "mistake" : "Holding past the point where alignment and breathing are still controlled.",
+    "movement" : "Lift your hips into one straight line and hold. Count seconds, not reps.",
+    "name" : "Side Plank",
+    "phases" : [
+      [
+        "Set",
+        "Stack joints and find a stable position."
+      ],
+      [
+        "Hold",
+        "Keep pressure even and breathe."
+      ],
+      [
+        "Stop",
+        "End before pain or shaking changes position."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Breathe through the hold.",
+    "secondary" : [
+      "Shoulders"
+    ],
+    "setup" : "Lie on one side with your elbow under your shoulder and feet stacked.",
+    "summary" : "Works your core, with help from shoulders.",
+    "tempo" : "Hold steady for the prescribed time; breathe instead of bracing harder every second."
+  },
+  {
+    "alternatives" : [
+      "Ab Wheel Rollout",
+      "Bird Dog",
+      "Hanging Knee Raise",
+      "Lying Leg Raise"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-deadBug-none",
+    "cues" : [
+      "Move slower than feels necessary.",
+      "Keep breathing.",
+      "Shorten the range if your back arches."
+    ],
+    "duration" : 5.8999999999999995,
+    "equipment" : "Bodyweight",
+    "execution" : "Reach one arm and the opposite leg away without letting your back lift, return, then switch.",
+    "hold" : false,
+    "mistake" : "Letting the low back lift to make the movement bigger.",
+    "movement" : "Reach one arm and the opposite leg away without letting your back lift, return, then switch.",
+    "name" : "Dead Bug",
+    "phases" : [
+      [
+        "Set",
+        "Low ribs down and back quiet."
+      ],
+      [
+        "Move",
+        "Move limbs slowly without trunk shift."
+      ],
+      [
+        "Reset",
+        "Return to center before the next rep."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Move slower than feels necessary.",
+    "secondary" : [
+
+    ],
+    "setup" : "Lie on your back with arms up and hips and knees bent 90 degrees, lower back gently down.",
+    "summary" : "Works your core.",
+    "tempo" : "Move slowly enough that the trunk does not shift."
+  },
+  {
+    "alternatives" : [
+      "Ab Wheel Rollout",
+      "Dead Bug",
+      "Hanging Knee Raise",
+      "Lying Leg Raise"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-birdDog-none",
+    "cues" : [
+      "Move slower than feels necessary.",
+      "Keep breathing.",
+      "Shorten the range if your back arches."
+    ],
+    "duration" : 6.1,
+    "equipment" : "Bodyweight",
+    "execution" : "Reach one arm and the opposite leg out level, pause, return, then switch.",
+    "hold" : false,
+    "mistake" : "Letting the low back lift to make the movement bigger.",
+    "movement" : "Reach one arm and the opposite leg out level, pause, return, then switch.",
+    "name" : "Bird Dog",
+    "phases" : [
+      [
+        "Set",
+        "Low ribs down and back quiet."
+      ],
+      [
+        "Move",
+        "Move limbs slowly without trunk shift."
+      ],
+      [
+        "Reset",
+        "Return to center before the next rep."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Move slower than feels necessary.",
+    "secondary" : [
+      "Lower back",
+      "Glutes"
+    ],
+    "setup" : "On hands and knees, hands under shoulders and knees under hips.",
+    "summary" : "Works your core, with help from lower back and glutes.",
+    "tempo" : "Move slowly enough that the trunk does not shift."
+  },
+  {
+    "alternatives" : [
+      "Ab Wheel Rollout",
+      "Bird Dog",
+      "Dead Bug",
+      "Hanging Knee Raise"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-sitUp-none",
+    "cues" : [
+      "Move without momentum.",
+      "Breathe out as you lift.",
+      "Shorten the range if your back arches."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Sit up without jerking your neck, then lower under control.",
+    "hold" : false,
+    "mistake" : "Using a swing or jerk to start each rep.",
+    "movement" : "Sit up without jerking your neck, then lower under control.",
+    "name" : "Sit-Up",
+    "phases" : [
+      [
+        "Set",
+        "Low ribs down and back quiet."
+      ],
+      [
+        "Move",
+        "Move limbs slowly without trunk shift."
+      ],
+      [
+        "Reset",
+        "Return to center before the next rep."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Move without momentum.",
+    "secondary" : [
+
+    ],
+    "setup" : "Lie on your back with knees bent, feet flat and arms crossed on your chest.",
+    "summary" : "Works your core.",
+    "tempo" : "Move slowly enough that the trunk does not shift."
+  },
+  {
+    "alternatives" : [
+      "Ab Wheel Rollout",
+      "Bird Dog",
+      "Dead Bug",
+      "Hanging Knee Raise"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-legRaise-none",
+    "cues" : [
+      "Move without momentum.",
+      "Breathe out as you lift.",
+      "Shorten the range if your back arches."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Raise your legs until they point up, then lower only as far as your back stays down.",
+    "hold" : false,
+    "mistake" : "Using a swing or jerk to start each rep.",
+    "movement" : "Raise your legs until they point up, then lower only as far as your back stays down.",
+    "name" : "Lying Leg Raise",
+    "phases" : [
+      [
+        "Set",
+        "Low ribs down and back quiet."
+      ],
+      [
+        "Move",
+        "Move limbs slowly without trunk shift."
+      ],
+      [
+        "Reset",
+        "Return to center before the next rep."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Move without momentum.",
+    "secondary" : [
+
+    ],
+    "setup" : "Lie on your back with your arms by your sides and lower back gently down.",
+    "summary" : "Works your core.",
+    "tempo" : "Move slowly enough that the trunk does not shift."
+  },
+  {
+    "alternatives" : [
+      "Ab Wheel Rollout",
+      "Bird Dog",
+      "Dead Bug",
+      "Lying Leg Raise"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-hangingKneeRaise-none",
+    "cues" : [
+      "Move without momentum.",
+      "Breathe out as you lift.",
+      "Shorten the range if your back arches."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Bring your knees up past your hips without swinging, then lower slowly.",
+    "hold" : false,
+    "mistake" : "Using a swing or jerk to start each rep.",
+    "movement" : "Bring your knees up past your hips without swinging, then lower slowly.",
+    "name" : "Hanging Knee Raise",
+    "phases" : [
+      [
+        "Set",
+        "Low ribs down and back quiet."
+      ],
+      [
+        "Move",
+        "Move limbs slowly without trunk shift."
+      ],
+      [
+        "Reset",
+        "Return to center before the next rep."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Move without momentum.",
+    "secondary" : [
+      "Forearms"
+    ],
+    "setup" : "Hang from a bar with straight arms and shoulders active.",
+    "summary" : "Works your core, with help from forearms.",
+    "tempo" : "Move slowly enough that the trunk does not shift."
+  },
+  {
+    "alternatives" : [
+      "Mountain Climber",
+      "Bird Dog",
+      "Dead Bug",
+      "Hanging Knee Raise"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-abWheel-wheel",
+    "cues" : [
+      "Move slower than feels necessary.",
+      "Keep breathing.",
+      "Shorten the range if your back arches."
+    ],
+    "duration" : 3.2,
+    "equipment" : "Bodyweight",
+    "execution" : "Roll forward only as far as your back stays flat, then pull the wheel back.",
+    "hold" : false,
+    "mistake" : "Letting the low back lift to make the movement bigger.",
+    "movement" : "Roll forward only as far as your back stays flat, then pull the wheel back.",
+    "name" : "Ab Wheel Rollout",
+    "phases" : [
+      [
+        "Set",
+        "Low ribs down and back quiet."
+      ],
+      [
+        "Move",
+        "Move limbs slowly without trunk shift."
+      ],
+      [
+        "Reset",
+        "Return to center before the next rep."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Move slower than feels necessary.",
+    "secondary" : [
+      "Lats",
+      "Shoulders"
+    ],
+    "setup" : "Kneel with the wheel under your shoulders and ribs down.",
+    "summary" : "Works your core, with help from lats and shoulders.",
+    "tempo" : "Move slowly enough that the trunk does not shift."
+  },
+  {
+    "alternatives" : [
+      "Ab Wheel Rollout",
+      "Bird Dog",
+      "Dead Bug",
+      "Hanging Knee Raise"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-mountainClimber-none",
+    "cues" : [
+      "Hands stay under your shoulders.",
+      "Hips stay low.",
+      "Slow down if your back sags."
+    ],
+    "duration" : 1.1400000000000001,
+    "equipment" : "Bodyweight",
+    "execution" : "Drive one knee toward your chest, switch legs, and keep your hips low.",
+    "hold" : false,
+    "mistake" : "Bouncing your hips up and down.",
+    "movement" : "Drive one knee toward your chest, switch legs, and keep your hips low.",
+    "name" : "Mountain Climber",
+    "phases" : [
+      [
+        "Set",
+        "Low ribs down and back quiet."
+      ],
+      [
+        "Move",
+        "Move limbs slowly without trunk shift."
+      ],
+      [
+        "Reset",
+        "Return to center before the next rep."
+      ]
+    ],
+    "primary" : "Core",
+    "primaryCue" : "Hands stay under your shoulders.",
+    "secondary" : [
+      "Shoulders",
+      "Quads"
+    ],
+    "setup" : "Start at the top of a push-up with your hands under your shoulders.",
+    "summary" : "Works your core, with help from shoulders and quads.",
+    "tempo" : "Move slowly enough that the trunk does not shift."
+  },
+  {
+    "alternatives" : [
+      "Plank",
+      "Side Plank",
+      "Towel Row Isometric",
+      "Wall Handstand Hold"
+    ],
+    "breathing" : "Keep breathing quietly through the hold or slow reps.",
+    "clip" : "demo-farmerCarry-dumbbells",
+    "cues" : [
+      "Stand tall.",
+      "Shoulders level.",
+      "Short, even steps."
+    ],
+    "duration" : 1.28,
+    "equipment" : "Dumbbell",
+    "execution" : "Walk with short, steady steps without leaning. Count seconds, not reps.",
+    "hold" : true,
+    "mistake" : "Leaning or rushing once your grip starts to go.",
+    "movement" : "Walk with short, steady steps without leaning. Count seconds, not reps.",
+    "name" : "Farmer Carry",
+    "phases" : [
+      [
+        "Set",
+        "Stack joints and find a stable position."
+      ],
+      [
+        "Hold",
+        "Keep pressure even and breathe."
+      ],
+      [
+        "Stop",
+        "End before pain or shaking changes position."
+      ]
+    ],
+    "primary" : "Forearms",
+    "primaryCue" : "Stand tall.",
+    "secondary" : [
+      "Core",
+      "Upper back"
+    ],
+    "setup" : "Stand tall with a heavy dumbbell in each hand.",
+    "summary" : "Works your forearms, with help from core and upper back.",
+    "tempo" : "Hold steady for the prescribed time; breathe instead of bracing harder every second."
+  }
+]
