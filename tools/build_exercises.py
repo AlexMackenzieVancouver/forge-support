@@ -4,7 +4,7 @@ import html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://alexmackenzievancouver.github.io/forge-support/"
 STORE = "https://apps.apple.com/app/apple-store/id6791003743?pt=128543160&amp;ct=%s&amp;mt=8"
-DATE = "2026-12-25"
+DATE = "2026-12-28"
 E = html.escape
 data = json.load(open(os.path.join(ROOT, "tools/exercises.json")))
 slug = lambda n: re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
