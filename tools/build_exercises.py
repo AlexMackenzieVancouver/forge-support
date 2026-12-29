@@ -2,7 +2,7 @@
 """Builds exercises/ from tools/exercises.json (exported from the Forge app) and the films in exercises/media."""
 import html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://alexmackenzievancouver.github.io/forge-support/"
+BASE = "https://forge-overload.vercel.app/"
 STORE = "https://apps.apple.com/app/apple-store/id6791003743?pt=128543160&amp;ct=%s&amp;mt=8"
 DATE = "2026-12-28"
 E = html.escape

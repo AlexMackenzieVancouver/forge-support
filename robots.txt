@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://forge-overload.vercel.app/sitemap.xml
